@@ -436,9 +436,9 @@ function openPhoto() {
   photoRows = [];
   $('photo').innerHTML = `
     <h2>写真で登録</h2>
-    <p class="note">ケースの背表紙が並んだ写真を選ぶと、文字を読み取って一覧と照合します。読み取れなかったソフトは下の検索から追加できます。</p>
-    <div class="row" style="margin:10px 0"><button class="btn pri" id="phPick">写真を撮る・選ぶ</button></div>
-    <input type="file" id="phIn" accept="image/*" hidden>
+    <p class="note">ケースの背表紙を撮影すると、文字を読み取って一覧と照合します。読み取れなかったソフトは下の検索から追加できます。</p>
+    <div class="row" style="margin:10px 0"><button class="btn pri" id="phPick">📷 写真を撮る</button></div>
+    <input type="file" id="phIn" accept="image/*" capture="environment" hidden>
     <div id="phView"></div>
     <div id="phStatus" class="note"></div>
     <div id="phRes"></div>
