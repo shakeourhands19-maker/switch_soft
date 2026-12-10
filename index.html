@@ -165,7 +165,7 @@ async function init() {
     const j = await r.json();
     games = j.items || []; updated = j.updated || '';
   } catch (e) { games = []; }
-  games.forEach(g => g._n = norm(g.title + ' ' + (g.maker || '')));
+  games.forEach(g => g._n = norm(g.title + ' ' + (g.kana || '') + ' ' + (g.maker || '')));
   setChips(); render();
 }
 

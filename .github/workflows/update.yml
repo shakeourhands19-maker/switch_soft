@@ -21,9 +21,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: データ形式の調査（一時）
-        run: python scripts/probe.py
-        continue-on-error: true
       - name: 公式サイトから取得
         run: python scripts/fetch_games.py
       - name: 変更があればコミット

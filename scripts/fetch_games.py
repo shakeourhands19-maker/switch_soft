@@ -21,14 +21,8 @@ DEBUG = os.path.join(ROOT, "data", "debug.json")
 API = "https://search.nintendo.jp/nintendo_soft/search.json"
 UA = "switch-soft-collection/1.0 (personal collection tracker; weekly)"
 LIMIT = 300
-MAX_PAGES = 80
+MAX_PAGES = 150
 JST = timezone(timedelta(hours=9))
-
-PKG_PATTERNS = [
-    re.compile(r"HAC-?P-?[A-Z0-9]{4,5}", re.I),
-    re.compile(r"BEE-?P-?[A-Z0-9]{4,5}", re.I),
-    re.compile(r"PKG|パッケージ|package", re.I),
-]
 
 
 def get(params):
@@ -52,104 +46,97 @@ def s(v):
     return "" if v is None else str(v)
 
 
+HARDS = {"1_HAC": 1, "05_BEE": 2}
+PKG_SFORMS = {"HAC_DOWNLOADABLE": 1, "HAC_CARD": 1, "BEE_DOWNLOADABLE": 2, "BEE_CARD": 2}
+IMG_CDN = "https://img-eshop.cdn.nintendo.net/i/{}.jpg"
+
+
 def hardware(it):
-    text = " ".join(s(it.get(k)) for k in ("hard", "hards", "hw", "platform", "icode", "id"))
-    if re.search(r"BEE|switch\s*2|switch2", text, re.I):
-        return 2
-    if re.search(r"HAC|switch", text, re.I):
-        return 1
-    return 0
+    return HARDS.get(s(it.get("hard")), 0)
 
 
 def is_package(it):
-    for k, v in it.items():
-        if k in ("title", "text", "desc", "description", "copyright"):
-            continue
-        t = s(v)
-        if any(p.search(t) for p in PKG_PATTERNS):
-            return True
-    return False
+    """sform_n が「パッケージ版」「パッケージ版／ダウンロード版」などならパッケージあり。"""
+    if "パッケージ" in s(it.get("sform_n")):
+        return True
+    return s(it.get("sform")) in PKG_SFORMS
 
 
 def norm_date(v):
     t = s(v).strip()
     m = re.match(r"(\d{4})[./\-年](\d{1,2})[./\-月](\d{1,2})", t)
-    if m:
+    if m and m.group(1) != "1900":
         return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
-    m = re.match(r"(\d{4})-(\d{2})-(\d{2})T", t)
-    if m:
-        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
     return ""
 
 
-def first(it, keys):
-    for k in keys:
-        v = it.get(k)
-        if v:
-            return s(v).strip()
+def image(it):
+    for k in ("iurl", "siurl"):
+        v = s(it.get(k)).strip()
+        if not v:
+            continue
+        if v.startswith("//"):
+            return "https:" + v
+        if v.startswith("http"):
+            return v
+        if re.fullmatch(r"[0-9a-f]{32,64}", v):
+            return IMG_CDN.format(v)
     return ""
 
 
 def to_game(it, hw):
-    gid = first(it, ("id", "icode", "nsuid", "code"))
-    title = first(it, ("title", "name", "formal_name"))
-    img = first(it, ("iurl", "img", "image", "imageUrl", "thumbnail", "screenshot_img_url"))
-    if img and img.startswith("//"):
-        img = "https:" + img
-    if img and not img.startswith("http"):
-        img = ""
-    url = first(it, ("url", "link"))
-    nsuid = first(it, ("nsuid",))
+    gid = s(it.get("id")).strip()
+    url = s(it.get("url")).strip()
+    nsuid = s(it.get("nsuid")).strip()
     if not url and nsuid:
         url = f"https://store-jp.nintendo.com/item/software/D{nsuid}"
     if url.startswith("/"):
         url = "https://www.nintendo.com" + url
     return {
         "id": gid,
-        "title": title,
+        "title": re.sub(r"\s+", " ", s(it.get("title")).replace("\u3000", " ")).strip(),
+        "kana": s(it.get("titlek")).strip(),
         "hw": hw,
-        "date": norm_date(first(it, ("pdate", "sdate", "release_date", "releaseDate", "dsdate"))),
-        "maker": first(it, ("maker", "pmaker", "publisher")),
-        "genre": first(it, ("genre", "genres")),
-        "img": img,
+        "date": norm_date(it.get("sdate")),
+        "maker": s(it.get("maker")).strip(),
+        "genre": s(it.get("genre")).strip(),
+        "img": image(it),
         "url": url,
     }
 
 
+def paginate(params, label):
+    got, page, total = [], 1, 0
+    while page <= MAX_PAGES:
+        items, total = items_of(get({**params, "limit": LIMIT, "page": page}))
+        got += items
+        if not items or len(got) >= total:
+            break
+        page += 1
+        time.sleep(1.0)
+    print(f"{label}: {len(got)} / {total}")
+    return got, total
+
+
 def fetch_all():
-    """機種フィルターを試し、うまくいかなければ全件から Switch 系を選ぶ。"""
+    """機種ごとに取得。パッケージ版の絞り込み指定が効けばそれを使い、効かなければ全件から選ぶ。"""
     raw, tried = [], []
-    for hard in (["1_HAC"], ["1_BEE", "2_BEE", "BEE"]):
-        for h in hard:
-            got, page = [], 1
-            while page <= MAX_PAGES:
-                params = {"opt_sshow": 1, "opt_hard[]": h, "limit": LIMIT, "page": page, "sort": "sodate desc"}
-                try:
-                    items, total = items_of(get(params))
-                except Exception as e:  # noqa: BLE001
-                    print(f"[warn] hard={h} page={page}: {e}", file=sys.stderr)
-                    break
-                got += items
-                if not items or len(got) >= total:
-                    break
-                page += 1
-                time.sleep(1.0)
-            tried.append({"hard": h, "count": len(got)})
-            print(f"hard={h}: {len(got)} items")
-            raw += got
-            if got:
-                break  # 同じ機種の別コードは試さない
-    if not raw:
-        print("[info] 機種フィルターで取得できなかったので全件取得します")
-        page = 1
-        while page <= MAX_PAGES:
-            items, total = items_of(get({"opt_sshow": 1, "limit": LIMIT, "page": page}))
-            raw += items
-            if not items or len(raw) >= total:
-                break
-            page += 1
-            time.sleep(1.0)
-        tried.append({"hard": "(all)", "count": len(raw)})
+    for hard in HARDS:
+        base = {"opt_sshow": 1, "opt_hard[]": hard, "sort": "sodate desc"}
+        sforms = [k for k, v in PKG_SFORMS.items() if v == HARDS[hard]]
+        filtered = {**base, "opt_sform[]": sforms}
+        ok = False
+        try:
+            head, total = items_of(get({**filtered, "limit": 50, "page": 1}))
+            share = sum(is_package(x) for x in head) / len(head) if head else 0
+            ok = bool(head) and share >= 0.9
+            tried.append({"hard": hard, "sform_filter_total": total, "package_share": round(share, 2)})
+        except Exception as e:  # noqa: BLE001
+            tried.append({"hard": hard, "sform_filter_error": str(e)})
+        time.sleep(1.0)
+        got, total = paginate(filtered if ok else base, f"{hard} ({'sform filter' if ok else 'all'})")
+        tried.append({"hard": hard, "mode": "sform" if ok else "all", "count": len(got), "total": total})
+        raw += got
     return raw, tried
 
 
