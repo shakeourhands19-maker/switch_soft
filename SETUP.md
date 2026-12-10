@@ -13,7 +13,7 @@
 1. スプレッドシートのメニューで **拡張機能 → Apps Script** を開きます。
 2. 最初から入っている `function myFunction() { … }` を全部消します。
 3. [gas/Code.gs](https://github.com/shakeourhands19-maker/switch_soft/blob/main/gas/Code.gs) の中身を全部コピーして貼り付けます（GitHub の画面右上のコピーボタンが便利です）。
-4. 6行目の `const KEY = 'ここを合言葉に変える';` の `ここを合言葉に変える` を、自分たちだけの合言葉に書き換えます。
+4. 上のほうにある `const KEY = 'ここを合言葉に変える';` の `ここを合言葉に変える` を、自分たちだけの合言葉に書き換えます。
    - 例：`const KEY = 'mario-2026-kinoko';`（英数字で10文字以上がおすすめ）
 5. 上の保存ボタン（フロッピーの絵）を押します。
 
