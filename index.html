@@ -79,6 +79,26 @@ main{padding:8px 12px 100px}
 .ver .vt{flex:1;min-width:0;font-size:13px}
 .stepper{display:flex;align-items:center;gap:10px}
 .stepper button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:20px;cursor:pointer}
+.fbtn{color:var(--text);border-color:var(--sub)}
+.fbtn.act{background:var(--accent);border-color:var(--accent);color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.pill{font-size:12px;padding:4px 10px;border-radius:14px;background:var(--accent-bg);color:var(--accent);border:none;cursor:pointer}
+.fsec{border-top:1px solid var(--line);padding:10px 0 6px}
+.fsec h3{font-size:13px;color:var(--sub);margin:0 0 4px;font-weight:600}
+.ck{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:14px;cursor:pointer}
+.ck input{width:20px;height:20px;margin:0;accent-color:var(--accent);flex-shrink:0}
+.ck .n{color:var(--sub);font-size:13px}
+.ck.zero{opacity:.4}
+.linkbtn{background:none;border:none;color:var(--sw2);font-size:13px;padding:6px 0;cursor:pointer}
+.sticky{position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.prev{width:100%;max-height:260px;object-fit:contain;border-radius:10px;background:#000;display:block}
+.bar2{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:8px 0}
+.bar2 i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
+.res{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.res input[type=checkbox]{width:20px;height:20px;accent-color:var(--ok);flex-shrink:0}
+.res .rt{flex:1;min-width:0}
+.res .ocr{font-size:11px;color:var(--muted)}
+.res select{font-size:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:3px}
 .stepper b{min-width:28px;text-align:center;font-size:18px}
 .more{display:block;margin:16px auto;padding:10px 24px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--sub)}
 .empty{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
@@ -115,24 +135,18 @@ main{padding:8px 12px 100px}
     <div class="count">所持 <b id="cOwn">0</b> / <span id="cAll">0</span>本</div>
   </div>
   <input id="q" class="search" type="search" placeholder="タイトル・メーカーで検索" autocomplete="off">
-  <div class="bar" id="fOwn">
-    <button class="chip on" data-v="all">すべて</button>
-    <button class="chip" data-v="yes">持っている</button>
-    <button class="chip" data-v="no">持っていない</button>
-    <button class="chip" data-v="nodate">購入日なし</button>
-    <span class="sep"></span>
-    <button class="chip on" data-hw="all">全機種</button>
-    <button class="chip" data-hw="1">Switch</button>
-    <button class="chip" data-hw="2">Switch 2</button>
-  </div>
-  <div class="bar" style="margin-top:6px">
+  <div class="bar">
+    <button class="chip fbtn" id="fBtn">絞り込み</button>
+    <button class="chip fbtn" id="pBtn">写真で登録</button>
     <select id="sort" class="sel" aria-label="並び替え">
+      <option value="buy">購入日 新しい順</option>
+      <option value="buyAsc">購入日 古い順</option>
       <option value="rel">発売日 新しい順</option>
       <option value="relAsc">発売日 古い順</option>
       <option value="title">タイトル順</option>
-      <option value="buy">購入日 新しい順</option>
     </select>
-    <span class="sep"></span>
+  </div>
+  <div class="bar" style="margin-top:6px">
     <button class="chip" data-view="list">リスト</button>
     <button class="chip" data-view="s">小</button>
     <button class="chip" data-view="l">大</button>
@@ -141,6 +155,7 @@ main{padding:8px 12px 100px}
 </div></header>
 
 <main class="wrap">
+  <div id="pills" class="pills"></div>
   <div class="meta"><span id="hit"></span><span id="upd"></span></div>
   <div id="out"></div>
 </main>
@@ -165,6 +180,12 @@ main{padding:8px 12px 100px}
   <div class="field"><label><input type="checkbox" id="vTitle" style="width:auto"> タイトルを表示する</label></div>
   <button class="btn pri" id="cDone" style="width:100%">この表示にする</button>
 </div></div>
+<div class="ov" id="ovFilter"><div class="sheet" style="padding-bottom:0">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h2>絞り込み</h2><button class="linkbtn" id="fClear">すべて解除</button></div>
+  <div id="fBody"></div>
+  <div class="sticky"><button class="btn pri" id="fDone" style="width:100%"></button></div>
+</div></div>
+<div class="ov" id="ovPhoto"><div class="sheet" id="photo"></div></div>
 <div class="toast" id="toast"></div>
 
 <script src="app.js"></script>
