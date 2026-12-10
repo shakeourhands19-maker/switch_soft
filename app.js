@@ -15,7 +15,7 @@ const FACETS = [
 ];
 const F = Object.fromEntries(FACETS.map(f => [f.key, new Set()]));
 const expanded = new Set(); let makerQ = '';
-const HW_LABEL = { '1': 'Switchのみ', '2': 'Switch 2のみ', both: '両機種' };
+const HW_LABEL = { '1': 'Switchのみ', '2': 'Switch 2のみ', both: 'Switch 1・2' };
 const OWN_LABEL = { yes: '持っている', no: '持っていない', nodate: '購入日なし' };
 let grid = { cols: 4, rows: 5, title: true };
 
@@ -281,7 +281,7 @@ function openDetail(key) {
 }
 
 function openAdd() {
-  $('ovMenu').classList.remove('show');
+  $('ovAdd').classList.remove('show');
   $('detail').innerHTML = `
     <h2>一覧にないソフトを追加</h2>
     <p class="note">限定版や、まだ自動取得されていないソフトを手動で追加できます。</p>
@@ -376,7 +376,9 @@ document.addEventListener('change', e => {
 $('fBtn').onclick = () => { renderFilter(); $('ovFilter').classList.add('show'); };
 $('fDone').onclick = () => $('ovFilter').classList.remove('show');
 $('fClear').onclick = () => { FACETS.forEach(f => F[f.key].clear()); makerQ = ''; shown = PAGE; render(); renderFilter(); };
-$('pBtn').onclick = () => openPhoto();
+$('fabAdd').onclick = () => $('ovAdd').classList.add('show');
+$('aClose').onclick = () => $('ovAdd').classList.remove('show');
+$('aPhoto').onclick = () => { $('ovAdd').classList.remove('show'); openPhoto(); };
 let qt; $('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { shown = PAGE; render(); }, 150); });
 $('sort').onchange = () => { store(LS_SORT, $('sort').value); shown = PAGE; render(); };
 $('fab').onclick = () => $('ovMenu').classList.add('show');

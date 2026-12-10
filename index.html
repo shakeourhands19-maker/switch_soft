@@ -103,6 +103,8 @@ main{padding:8px 12px 100px}
 .more{display:block;margin:16px auto;padding:10px 24px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--sub)}
 .empty{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
 /* fab / menu */
+.fab.add{bottom:calc(80px + env(safe-area-inset-bottom));background:var(--card);color:var(--accent);border:2px solid var(--accent)}
+.fab.add svg{width:28px;height:28px;display:block;margin:auto}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:52px;height:52px;border-radius:50%;background:var(--accent);color:#fff;border:none;font-size:26px;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer;z-index:20}
 /* modal */
 .ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:none;align-items:flex-end;justify-content:center}
@@ -137,7 +139,6 @@ main{padding:8px 12px 100px}
   <input id="q" class="search" type="search" placeholder="タイトル・メーカーで検索" autocomplete="off">
   <div class="bar">
     <button class="chip fbtn" id="fBtn">絞り込み</button>
-    <button class="chip fbtn" id="pBtn">写真で登録</button>
     <select id="sort" class="sel" aria-label="並び替え">
       <option value="buy">購入日 新しい順</option>
       <option value="buyAsc">購入日 古い順</option>
@@ -160,12 +161,12 @@ main{padding:8px 12px 100px}
   <div id="out"></div>
 </main>
 
-<button class="fab" id="fab" aria-label="メニュー">≡</button>
+<button class="fab add" id="fabAdd" aria-label="ソフトを登録"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></button>
+<button class="fab" id="fab" aria-label="バックアップ">≡</button>
 
 <div class="ov" id="ovDetail"><div class="sheet" id="detail"></div></div>
 <div class="ov" id="ovMenu"><div class="sheet menu">
-  <h2 style="margin-bottom:12px">メニュー</h2>
-  <button class="btn" id="mAdd">＋ 一覧にないソフトを追加</button>
+  <h2 style="margin-bottom:12px">バックアップ</h2>
   <button class="btn" id="mExport">⬇ バックアップを保存</button>
   <button class="btn" id="mImport">⬆ バックアップから読み込み</button>
   <input type="file" id="fileIn" accept=".json,application/json" hidden>
@@ -179,6 +180,12 @@ main{padding:8px 12px 100px}
   <div class="field"><label>縦の行数（1画面あたり）</label><div class="stepper"><button data-st="rows" data-d="-1">−</button><b id="vRows"></b><button data-st="rows" data-d="1">＋</button></div></div>
   <div class="field"><label><input type="checkbox" id="vTitle" style="width:auto"> タイトルを表示する</label></div>
   <button class="btn pri" id="cDone" style="width:100%">この表示にする</button>
+</div></div>
+<div class="ov" id="ovAdd"><div class="sheet menu">
+  <h2 style="margin-bottom:12px">ソフトを登録</h2>
+  <button class="btn" id="aPhoto">📷 写真で登録</button>
+  <button class="btn" id="mAdd">＋ 一覧にないソフトを追加</button>
+  <button class="btn" id="aClose" style="text-align:center">閉じる</button>
 </div></div>
 <div class="ov" id="ovFilter"><div class="sheet" style="padding-bottom:0">
   <div style="display:flex;justify-content:space-between;align-items:center"><h2>絞り込み</h2><button class="linkbtn" id="fClear">すべて解除</button></div>
