@@ -100,6 +100,9 @@ main{padding:8px 12px 100px}
 .res .rt{flex:1;min-width:0}
 .res .ocr{font-size:11px;color:var(--muted)}
 .res select{font-size:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:3px}
+.sync{font-size:11px;padding:3px 8px;border-radius:10px;border:none;background:var(--ok-bg);color:var(--ok);margin-left:auto;margin-right:8px;cursor:pointer;white-space:nowrap}
+.sync.error,.sync.key{background:var(--accent-bg);color:var(--accent)}
+.sync.loading,.sync.saving{background:var(--line);color:var(--sub)}
 .stepper b{min-width:28px;text-align:center;font-size:18px}
 .more{display:block;margin:16px auto;padding:10px 24px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--sub)}
 .empty{text-align:center;color:var(--muted);padding:40px 0;font-size:14px}
@@ -135,6 +138,7 @@ main{padding:8px 12px 100px}
 <header><div class="wrap">
   <div class="top">
     <h1><span class="dot"></span>Switch ソフト管理</h1>
+    <button id="syncBadge" class="sync off" style="display:none"></button>
     <div class="count">所持 <b id="cOwn">0</b> / <span id="cAll">0</span>本</div>
   </div>
   <input id="q" class="search" type="search" placeholder="タイトル・メーカーで検索" autocomplete="off">
@@ -167,7 +171,8 @@ main{padding:8px 12px 100px}
 
 <div class="ov" id="ovDetail"><div class="sheet" id="detail"></div></div>
 <div class="ov" id="ovMenu"><div class="sheet menu">
-  <h2 style="margin-bottom:12px">バックアップ</h2>
+  <h2 style="margin-bottom:12px">バックアップ・共有</h2>
+  <button class="btn" id="mShare">👥 夫婦で共有（Googleスプレッドシート）</button>
   <button class="btn" id="mExport">⬇ バックアップを保存</button>
   <button class="btn" id="mImport">⬆ バックアップから読み込み</button>
   <input type="file" id="fileIn" accept=".json,application/json" hidden>
@@ -193,9 +198,10 @@ main{padding:8px 12px 100px}
   <div id="fBody"></div>
   <div class="sticky"><button class="btn pri" id="fDone" style="width:100%"></button></div>
 </div></div>
+<div class="ov" id="ovShare"><div class="sheet" id="share"></div></div>
 <div class="ov" id="ovPhoto"><div class="sheet" id="photo"></div></div>
 <div class="toast" id="toast"></div>
 
-<script src="app.js?v=20261210-4"></script>
+<script src="app.js?v=20261210-5"></script>
 </body>
 </html>

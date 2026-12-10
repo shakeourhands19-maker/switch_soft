@@ -23,7 +23,7 @@ const $ = id => document.getElementById(id);
 const bind = (id, ev, fn) => { const el = $(id); if (el) el[ev] = fn; };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-const save = () => { store(LS_OWN, own); store(LS_CUSTOM, custom); };
+const save = () => { store(LS_OWN, own); store(LS_CUSTOM, custom); queuePush(); };
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const fmt = s => s ? s.replace(/-/g, '/') : '';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -37,12 +37,14 @@ function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add
 own = load(LS_OWN, {}); custom = load(LS_CUSTOM, []); view = load(LS_VIEW, 'list'); $('sort').value = load(LS_SORT, 'buy'); grid = { ...grid, ...load(LS_GRID, {}) };
 
 async function init() {
+  readShareLink();
   try {
     const r = await fetch('data/games.json?' + Date.now());
     const j = await r.json();
     games = j.items || []; updated = j.updated || '';
   } catch (e) { games = []; }
   build(); setChips(); render();
+  syncStatus(); pull();
 }
 
 /* 同じソフトの Switch 版・Switch 2 版（Nintendo Switch 2 Edition 含む）を1つにまとめる */
@@ -518,6 +520,171 @@ function savePhoto() {
   save(); render(); $('ovPhoto').classList.remove('show');
   toast(n ? `${n}本を登録しました` : 'すべて登録済みでした');
 }
+
+/* ===== 夫婦で共有（Google スプレッドシート） ===== */
+const LS_SYNC = 'sw-sync-v1', LS_SNAP = 'sw-snap-v1';
+let syncCfg = load(LS_SYNC, null);           // { url, key }
+let snap = load(LS_SNAP, null);              // 最後にサーバーと一致していた状態 { own:{}, custom:{} }
+let syncState = 'off', syncBusy = false, lastSync = '';
+const cmap = arr => Object.fromEntries(arr.map(c => [c.id, { id: c.id, title: c.title, hw: c.hw, date: c.date || '', maker: c.maker || '', custom: true }]));
+const ownN = v => v ? { buy: v.buy || '', memo: v.memo || '' } : undefined;
+const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
+
+async function api(method, body) {
+  const u = syncCfg.url + (method === 'GET' ? `?key=${encodeURIComponent(syncCfg.key)}&t=${Date.now()}` : '');
+  const r = await fetch(u, method === 'GET' ? {} : { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ key: syncCfg.key, ...body }) });
+  const j = await r.json();
+  if (j.error === 'key') throw new Error('key');
+  if (!j.own) throw new Error('bad');
+  return j;
+}
+/* 3者マージ：自分が変えていない項目は相手（サーバー）の内容、自分が変えた項目は自分の内容 */
+function merge3(base, local, remote) {
+  const out = {};
+  new Set([...Object.keys(base), ...Object.keys(local), ...Object.keys(remote)]).forEach(id => {
+    const v = same(local[id], base[id]) ? remote[id] : local[id];
+    if (v !== undefined) out[id] = v;
+  });
+  return out;
+}
+function adopt(remote, base) {
+  const lo = Object.fromEntries(Object.entries(own).map(([k, v]) => [k, ownN(v)]));
+  const lc = cmap(custom);
+  const before = JSON.stringify(own) + JSON.stringify(custom);
+  own = merge3(base.own, lo, remote.own);
+  custom = Object.values(merge3(base.custom, lc, remote.custom));
+  snap = { own: remote.own, custom: remote.custom };
+  store(LS_SNAP, snap); store(LS_OWN, own); store(LS_CUSTOM, custom);
+  lastSync = new Date().toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit' });
+  if (JSON.stringify(own) + JSON.stringify(custom) !== before) { build(); render(); }
+}
+function diffOps() {
+  if (!snap) return [];
+  const ops = [];
+  Object.entries(own).forEach(([id, v]) => { if (!same(ownN(v), snap.own[id])) ops.push({ t: 'own', id, v: ownN(v) }); });
+  Object.keys(snap.own).forEach(id => { if (!own[id]) ops.push({ t: 'own', id, del: true }); });
+  const lc = cmap(custom);
+  Object.entries(lc).forEach(([id, v]) => { if (!same(v, snap.custom[id])) ops.push({ t: 'custom', id, v }); });
+  Object.keys(snap.custom).forEach(id => { if (!lc[id]) ops.push({ t: 'custom', id, del: true }); });
+  return ops;
+}
+function queuePush() { if (!syncCfg) return; clearTimeout(queuePush.t); queuePush.t = setTimeout(push, 500); }
+async function push() {
+  if (!syncCfg || !snap || syncBusy) { if (syncBusy) queuePush(); return; }
+  const ops = diffOps(); if (!ops.length) return;
+  syncBusy = true; syncStatus('saving');
+  const base = snap;
+  try { const st = await api('POST', { ops }); adopt(st, base); syncStatus('ok'); }
+  catch (e) { syncStatus(e.message === 'key' ? 'key' : 'error'); }
+  finally { syncBusy = false; }
+  if (diffOps().length) queuePush();
+}
+async function pull() {
+  if (!syncCfg || syncBusy) return;
+  syncBusy = true; syncStatus('loading');
+  try {
+    const st = await api('GET');
+    adopt(st, snap || { own: {}, custom: {} });
+    syncStatus('ok');
+  } catch (e) { syncStatus(e.message === 'key' ? 'key' : 'error'); }
+  finally { syncBusy = false; }
+  if (diffOps().length) push();
+}
+function syncStatus(st) {
+  if (st) syncState = st;
+  if (!syncCfg) syncState = 'off';
+  const el = $('syncBadge'); if (!el) return;
+  const map = { off: '', loading: '同期中…', saving: '保存中…', ok: '共有中', error: '同期できません', key: '合言葉が違います' };
+  el.textContent = map[syncState] || '';
+  el.className = 'sync ' + syncState;
+  el.style.display = syncState === 'off' ? 'none' : '';
+}
+/* 初めてつなぐとき：両方のデータを合わせる（購入日・メモは入っている方を残す） */
+async function connect(url, key) {
+  syncCfg = { url: url.trim(), key: key.trim() };
+  syncStatus('loading');
+  try {
+    const st = await api('GET');
+    const mo = { ...st.own };
+    Object.entries(own).forEach(([id, v]) => {
+      const r = mo[id];
+      mo[id] = r ? { buy: r.buy || v.buy || '', memo: r.memo || v.memo || '' } : ownN(v);
+    });
+    own = mo;
+    const mc = { ...st.custom, ...cmap(custom) };
+    custom = Object.values(mc);
+    snap = { own: st.own, custom: st.custom };
+    store(LS_SYNC, syncCfg); store(LS_SNAP, snap); store(LS_OWN, own); store(LS_CUSTOM, custom);
+    build(); render(); syncStatus('ok');
+    await push();
+    return true;
+  } catch (e) {
+    syncCfg = null; syncStatus('off');
+    alert(e.message === 'key' ? '合言葉が違います。Apps Script に書いた合言葉と同じものを入れてください。' : 'つなげませんでした。URLが正しいか、デプロイのアクセス設定が「全員」になっているか確認してください。');
+    return false;
+  }
+}
+function disconnect() {
+  if (!confirm('共有をやめますか？この端末のデータはそのまま残ります。')) return;
+  syncCfg = null; snap = null;
+  try { localStorage.removeItem(LS_SYNC); localStorage.removeItem(LS_SNAP); } catch {}
+  syncStatus('off'); openShare();
+}
+const b64e = s => btoa(unescape(encodeURIComponent(s)));
+const b64d = s => decodeURIComponent(escape(atob(s)));
+function shareLink() { return location.origin + location.pathname + '#share=' + encodeURIComponent(b64e(JSON.stringify(syncCfg))); }
+function readShareLink() {
+  const m = location.hash.match(/share=([^&]+)/); if (!m) return;
+  history.replaceState(null, '', location.pathname + location.search);
+  try {
+    const c = JSON.parse(b64d(decodeURIComponent(m[1])));
+    if (c.url && c.key && (!syncCfg || syncCfg.url !== c.url)) {
+      setTimeout(async () => { if (await connect(c.url, c.key)) toast('共有をはじめました'); }, 300);
+    }
+  } catch {}
+}
+function openShare() {
+  $('ovMenu').classList.remove('show');
+  if (!syncCfg) {
+    $('share').innerHTML = `
+      <h2>夫婦で共有</h2>
+      <p class="note">Googleスプレッドシートを保存先にして、2台のスマホで同じ所持データを使います。準備の手順は「設定手順」を見てください。</p>
+      <div class="field"><label>ウェブアプリのURL</label><input id="shUrl" type="url" placeholder="https://script.google.com/macros/s/…/exec"></div>
+      <div class="field"><label>合言葉</label><input id="shKey" type="text" autocomplete="off"></div>
+      <p id="shErr" style="color:var(--accent);font-size:13px;display:none"></p>
+      <div class="row"><button class="btn" id="shClose">閉じる</button><button class="btn pri" id="shGo">つなぐ</button></div>
+      <p class="note" style="margin-top:12px"><a class="link" href="https://github.com/shakeourhands19-maker/switch_soft/blob/main/SETUP.md" target="_blank" rel="noopener">設定手順を見る ↗</a></p>`;
+    $('shGo').onclick = async () => {
+      const u = $('shUrl').value.trim(), k = $('shKey').value.trim(), er = $('shErr');
+      if (!/^https:\/\/script\.google(usercontent)?\.com\//.test(u)) { er.textContent = 'Apps Script のウェブアプリURL（https://script.google.com/…）を入れてください'; er.style.display = 'block'; return; }
+      if (!k) { er.textContent = '合言葉を入れてください'; er.style.display = 'block'; return; }
+      $('shGo').textContent = 'つないでいます…';
+      if (await connect(u, k)) { toast('共有をはじめました'); openShare(); } else $('shGo').textContent = 'つなぐ';
+    };
+    [$('shUrl'), $('shKey')].forEach(i => i.oninput = () => $('shErr').style.display = 'none');
+  } else {
+    $('share').innerHTML = `
+      <h2>夫婦で共有</h2>
+      <p class="note">状態：<b>${esc({ ok: '共有中', loading: '同期中', saving: '保存中', error: '同期できません（通信を確認してください）', key: '合言葉が違います' }[syncState] || '')}</b>${lastSync ? `（最終同期 ${lastSync}）` : ''}</p>
+      <p class="note">もう1台には、下のボタンで送るリンクを開いてもらうだけで共有がはじまります。リンクには合言葉が含まれるので、夫婦の間だけで送ってください。</p>
+      <button class="btn pri" id="shSend" style="width:100%;margin:6px 0">もう1台に共有リンクを送る</button>
+      <button class="btn" id="shNow" style="width:100%;margin:6px 0">今すぐ同期</button>
+      <div class="row" style="margin-top:6px"><button class="btn" id="shClose">閉じる</button><button class="btn" id="shOff">共有をやめる</button></div>`;
+    $('shSend').onclick = async () => {
+      const url = shareLink();
+      if (navigator.share) { try { await navigator.share({ title: 'Switch ソフト管理（共有）', url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+      try { await navigator.clipboard.writeText(url); toast('リンクをコピーしました'); } catch { prompt('このリンクを送ってください', url); }
+    };
+    $('shNow').onclick = async () => { await pull(); openShare(); toast(syncState === 'ok' ? '同期しました' : '同期できませんでした'); };
+    $('shOff').onclick = disconnect;
+  }
+  $('shClose').onclick = () => $('ovShare').classList.remove('show');
+  $('ovShare').classList.add('show');
+}
+window.addEventListener('hashchange', readShareLink);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pull(); });
+bind('mShare', 'onclick', openShare);
+bind('syncBadge', 'onclick', openShare);
 
 init();
 })();
