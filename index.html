@@ -48,6 +48,8 @@ main{padding:8px 12px 100px}
 .grid .th{width:100%;aspect-ratio:1/1}
 .grid .item.no .th{opacity:.45;filter:grayscale(.6)}
 .grid .tg{position:absolute;top:5px;right:5px}
+.hwtag{position:absolute;left:5px;top:5px;font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;background:var(--sw2);color:#fff}
+.grid.l .hwtag{display:none}
 .grid .t{font-size:13px;font-weight:600;line-height:1.35;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .grid.s .t,.grid.s .sub{display:none}
 .th{border-radius:8px;background:var(--line);overflow:hidden;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:11px;text-align:center;position:relative}
@@ -219,7 +221,7 @@ function render() {
     const o = own[g.id];
     const tg = `<button class="tg ${o ? 'on' : ''}" data-tg="${esc(g.id)}" aria-label="${o ? '所持を外す' : '持っているに登録'}">${o ? '✓' : '＋'}</button>`;
     if (view === 'list') return `<div class="item" data-id="${esc(g.id)}" data-t="${esc(g.title)}">${thumb(g)}<div class="info"><div class="t">${esc(g.title)}</div><div class="sub">${badges(g)}</div></div>${tg}</div>`;
-    return `<div class="item ${o ? '' : 'no'}" data-id="${esc(g.id)}" data-t="${esc(g.title)}">${thumb(g)}${tg}<div class="t">${esc(g.title)}</div><div class="sub">${badges(g)}</div></div>`;
+    return `<div class="item ${o ? '' : 'no'}" data-id="${esc(g.id)}" data-t="${esc(g.title)}">${thumb(g)}${g.hw == 2 ? '<span class="hwtag">Switch 2</span>' : ''}${tg}<div class="t">${esc(g.title)}</div><div class="sub">${badges(g)}</div></div>`;
   }).join('');
   out.className = view === 'list' ? 'list' : 'grid ' + view;
   out.innerHTML = items + (v.length > shown ? `<button class="more" id="more">さらに表示（残り${v.length - shown}件）</button>` : '');
