@@ -20,6 +20,7 @@ const OWN_LABEL = { yes: '持っている', no: '持っていない', nodate: '�
 let grid = { cols: 4, rows: 5, title: true };
 
 const $ = id => document.getElementById(id);
+const bind = (id, ev, fn) => { const el = $(id); if (el) el[ev] = fn; };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const save = () => { store(LS_OWN, own); store(LS_CUSTOM, custom); };
@@ -373,20 +374,20 @@ document.addEventListener('change', e => {
   cb.checked ? set.add(cb.dataset.fv) : set.delete(cb.dataset.fv);
   shown = PAGE; render(); renderFilter();
 });
-$('fBtn').onclick = () => { renderFilter(); $('ovFilter').classList.add('show'); };
-$('fDone').onclick = () => $('ovFilter').classList.remove('show');
-$('fClear').onclick = () => { FACETS.forEach(f => F[f.key].clear()); makerQ = ''; shown = PAGE; render(); renderFilter(); };
-$('fabAdd').onclick = () => $('ovAdd').classList.add('show');
-$('aClose').onclick = () => $('ovAdd').classList.remove('show');
-$('aPhoto').onclick = () => { $('ovAdd').classList.remove('show'); openPhoto(); };
-let qt; $('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { shown = PAGE; render(); }, 150); });
-$('sort').onchange = () => { store(LS_SORT, $('sort').value); shown = PAGE; render(); };
-$('fab').onclick = () => $('ovMenu').classList.add('show');
-$('mClose').onclick = () => $('ovMenu').classList.remove('show');
-$('mAdd').onclick = openAdd;
-$('mExport').onclick = exportData;
-$('mImport').onclick = () => $('fileIn').click();
-$('fileIn').onchange = e => { const f = e.target.files[0]; if (f) importData(f); e.target.value = ''; };
+bind('fBtn', 'onclick', () => { renderFilter(); $('ovFilter').classList.add('show'); });
+bind('fDone', 'onclick', () => $('ovFilter').classList.remove('show'));
+bind('fClear', 'onclick', () => { FACETS.forEach(f => F[f.key].clear()); makerQ = ''; shown = PAGE; render(); renderFilter(); });
+bind('fabAdd', 'onclick', () => $('ovAdd').classList.add('show'));
+bind('aClose', 'onclick', () => $('ovAdd').classList.remove('show'));
+bind('aPhoto', 'onclick', () => { $('ovAdd').classList.remove('show'); openPhoto(); });
+let qt; bind('q', 'oninput', () => { clearTimeout(qt); qt = setTimeout(() => { shown = PAGE; render(); }, 150); });
+bind('sort', 'onchange', () => { store(LS_SORT, $('sort').value); shown = PAGE; render(); });
+bind('fab', 'onclick', () => $('ovMenu').classList.add('show'));
+bind('mClose', 'onclick', () => $('ovMenu').classList.remove('show'));
+bind('mAdd', 'onclick', openAdd);
+bind('mExport', 'onclick', exportData);
+bind('mImport', 'onclick', () => $('fileIn').click());
+bind('fileIn', 'onchange', e => { const f = e.target.files[0]; if (f) importData(f); e.target.value = ''; });
 let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => view === 'c' && applyGrid(), 150); });
 
 /* ===== 写真から登録（Tesseract.js による無料の文字認識） ===== */
