@@ -156,6 +156,16 @@ def main():
         cands.append((g, is_package(it)))
 
     pkg = [g for g, p in cands if p]
+    # 同じ機種・同じタイトルの重複（公式データ内の紹介用エントリ「_2」「-2」など）は1件にまとめる
+    pkg.sort(key=lambda g: (bool(re.search(r"[_-]\d+$", g["id"])), not g["img"].startswith(IMG_CDN[:30])))
+    uniq, seen_t = [], set()
+    for g in pkg:
+        k = (g["hw"], re.sub(r"\s+", "", g["title"]))
+        if k in seen_t:
+            continue
+        seen_t.add(k)
+        uniq.append(g)
+    pkg = uniq
     # パッケージ判定が一件も効かない場合は、空にしないよう全件を使う（debug.json で要調整）
     use = pkg if pkg else [g for g, _ in cands]
 
@@ -165,7 +175,11 @@ def main():
             old = {g["id"]: g for g in json.load(f).get("items", [])}
     today = datetime.now(JST).strftime("%Y-%m-%d")
     first_run = not old
-    merged = dict(old)
+    keep = {g["id"] for g in use}
+    titles = {(g["hw"], re.sub(r"\s+", "", g["title"])) for g in use}
+    # 今回まとめた重複エントリは過去データからも消す
+    merged = {k: v for k, v in old.items()
+              if k in keep or (v.get("hw"), re.sub(r"\s+", "", v.get("title", ""))) not in titles}
     new_count = 0
     for g in use:
         prev = old.get(g["id"])
