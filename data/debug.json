@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T11:11:06+09:00",
+ "run": "2026-12-10T11:27:49+09:00",
  "tried": [
   {
    "hard": "1_HAC",
@@ -26,10 +26,10 @@
  ],
  "raw": 2185,
  "switch_items": 2185,
- "package_detected": 2185,
- "used": 2185,
- "new": 2185,
- "total": 2185,
+ "package_detected": 2165,
+ "used": 2165,
+ "new": 0,
+ "total": 2165,
  "keys": {
   "id": 500,
   "title": 500,
