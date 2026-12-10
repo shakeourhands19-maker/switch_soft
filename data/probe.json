@@ -1,0 +1,2007 @@
+{
+ "q:マリオカート ワールド": {
+  "total": 2,
+  "items": [
+   {
+    "id": "70010000092842",
+    "title": "マリオカート ワールド",
+    "text": "『マリオカート ワールド』の舞台は、どこまでも続くひとつながりの世界。コースを飛び出してレースを繰り広げたり、世界の端から端まで大陸横断ラリーに挑んだり、24人対戦によるハチャメチャレースが幕を開ける！\nまた、広い世界を自由気ままにドライブできる「フリーラン」では、お気に入りのスポットを見つけて記念撮影をしたり、オンラインで世界中のプレイヤーやフレンドと一緒にドライブを楽しむことも。\n\n",
+    "url": "https://www.nintendo.com/jp/games/switch2/aaaaa/index.html",
+    "titlek": "マリオカートワールド",
+    "nsuid": "70010000092842",
+    "pdate": "2025-04-04 09:00:00",
+    "icode": "AAAAA",
+    "hard": "05_BEE",
+    "sform": "BEE_DOWNLOADABLE",
+    "pprice": 9980.0,
+    "dprice": 8980.0,
+    "sdate": "2025.6.5",
+    "sodate": "2025D06A05",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "33638bbb2ed5876a9b19b32fd9b24045452a5c292031c7410870a28fd72f7801",
+    "genre": [
+     "レース"
+    ],
+    "cero": [
+     "1"
+    ],
+    "cdp": null,
+    "right": "© Nintendo",
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": [
+     "TV_MODE",
+     "TABLETOP_MODE",
+     "HANDHELD_MODE",
+     "MEMBERSHIP_ONLINE_PLAY"
+    ],
+    "player": [
+     "1~4"
+    ],
+    "lang": [
+     "ja",
+     "en",
+     "fr",
+     "de",
+     "it",
+     "es",
+     "ko",
+     "nl",
+     "pt",
+     "ru",
+     "zh_CN",
+     "es_US",
+     "fr_US",
+     "pt_US",
+     "zh_TW",
+     "en_US",
+     "pl",
+     "th"
+    ],
+    "hcopy": [
+     "大陸横断。世界をまたぐレースが開幕！"
+    ],
+    "price": 8980.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 8980.0,
+    "nplayer": [
+     "2~24"
+    ],
+    "lplayer": [
+     "2~8"
+    ],
+    "apps": [
+     "0"
+    ],
+    "nso": [
+     "1"
+    ],
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2025-06-05 00:00:00",
+    "memo": null,
+    "sform_n": "パッケージ版／ダウンロード版",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": [
+     "b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+     "9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b",
+     "bbe82fcb30221d01b574da4526ca167e4a1bb911bf013a813c0f656d087d11f6",
+     "e1d4d1107e7c54899eccc1b12b6c4426f471fd7600a43b3f37aca34865d48d94",
+     "e0c211ccca9b4e1d4f1359b21c05c07ab62638929256a50518b6efe1ec185ee8",
+     "ecfbcc3227114c09fb1984843f188a531cc6e64180bfaf2f7386613b0ca51afe"
+    ],
+    "mvtype": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    "mvname": null,
+    "mvurl": [
+     "https://www.youtube.com/watch?v=iVfiFFH_Kq8",
+     "https://www.youtube.com/watch?v=6_YfdUZTnxE",
+     "https://www.youtube.com/watch?v=K07EL0OSG6I",
+     "https://www.youtube.com/watch?v=qQqHRbJ4aAI",
+     "https://www.youtube.com/watch?v=ku-OcyWLKBk",
+     "https://www.youtube.com/watch?v=h2lGZeWopDY",
+     "https://www.youtube.com/watch?v=f2BXWA80r-w",
+     "https://www.youtube.com/watch?v=krV4CwWtV2Q",
+     "https://www.youtube.com/watch?v=n2WCjtpl48U",
+     "https://www.youtube.com/watch?v=lL0BXUUZKrY",
+     "https://www.youtube.com/watch?v=-x3z1nOQcRw",
+     "https://www.youtube.com/watch?v=ETKWkMiJYk0",
+     "https://www.youtube.com/watch?v=8cnpeMf5mYI",
+     "https://www.youtube.com/watch?v=s_OM1KZMHGQ",
+     "https://www.youtube.com/watch?v=sK0ydjQ3e44",
+     "https://www.youtube.com/watch?v=9hr7ubWxn6M"
+    ],
+    "mvsdates": [
+     "2025-04-17 23:00:00",
+     "2026-11-25 10:00:00",
+     "2026-07-01 14:00:00",
+     "2025-11-27 10:00:00",
+     "2025-11-27 10:00:00",
+     "2025-06-02 10:00:00",
+     "2025-06-02 10:00:00",
+     "2025-05-22 10:00:00",
+     "2025-05-22 10:00:00",
+     "2025-05-22 10:00:00",
+     "2025-05-15 10:00:00",
+     "2025-05-15 10:00:00",
+     "2025-04-18 22:00:00",
+     "2025-04-18 22:00:00",
+     "2025-04-18 22:00:00",
+     "2025-04-03 00:00:00"
+    ],
+    "mvedates": [
+     "",
+     "",
+     "",
+     "2026-05-22 16:59:59",
+     "2026-05-22 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-04-17 16:59:59",
+     "2026-04-17 16:59:59",
+     "2026-04-17 16:59:59"
+    ],
+    "siurl": "bc6b04cfeac84672c1a7e934a99ff61f51a84699f71de56c98830caf15c5e0fe",
+    "dcolors": [
+     "F2FAFD",
+     "050505",
+     "73452F"
+    ],
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": [
+     "世界を自由にかけ回る",
+     "手足や体と連動して操作",
+     "難易度が選べる",
+     "オンラインで対戦",
+     "オンラインでフレンドと",
+     "最速タイムにチャレンジ",
+     "パーティー",
+     "ともだちや家族と集まって",
+     "1台の本体でいっしょにあそべる",
+     "レース",
+     "オンラインランキング",
+     "本体を持ちよってあそべる"
+    ],
+    "tags": [
+     "RUN_AROUND:世界を自由にかけ回る",
+     "MOTION_CONTROL:手足や体と連動して操作",
+     "DIFFICULTY_LEVEL:難易度が選べる",
+     "ONLINE_BATTLE:オンラインで対戦",
+     "FRIEND_MATCHING:オンラインでフレンドと",
+     "TIME_ATTACK:最速タイムにチャレンジ",
+     "PARTY:パーティー",
+     "FRIENDS_FAMILY:ともだちや家族と集まって",
+     "SHARING:1台の本体でいっしょにあそべる",
+     "RACING:レース",
+     "ONLINE_RANKING:オンラインランキング",
+     "LOCAL_CONNECTION:本体を持ちよってあそべる"
+    ],
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 6.6565275
+   },
+   {
+    "id": "nintendo-switch2-mk-set",
+    "title": "Nintendo Switch 2 マリオカート ワールド セット",
+    "text": null,
+    "url": "https://www.nintendo.com/jp/hardware/switch2/lineup/index.html",
+    "titlek": "にんてんどーすいっち２つーまりおかーとわーるどせっと",
+    "nsuid": null,
+    "pdate": "2025-04-02 22:00:00",
+    "icode": null,
+    "hard": "05_BEE",
+    "sform": "hard",
+    "pprice": null,
+    "dprice": null,
+    "sdate": "2025.6.5",
+    "sodate": "2025D06A05",
+    "ssitu": null,
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.com/jp/data/img/hero/switch2-mariokart-set.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": null,
+    "yomi": null,
+    "sicon": null,
+    "n3ds": null,
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": null,
+    "tr": null,
+    "series": null,
+    "sale_flg": "0",
+    "current_price": null,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": null,
+    "dsdate": null,
+    "memo": null,
+    "sform_n": null,
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": "https://www.nintendo.com/jp/data/img/hero/switch2-mariokart-set_square.jpg",
+    "dcolors": null,
+    "sctg": null,
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 4.135452
+   }
+  ]
+ },
+ "q:ドンキーコング バナンザ": {
+  "total": 2,
+  "items": [
+   {
+    "id": "70010000096306",
+    "title": "ドンキーコング バナンザ",
+    "text": "巨大な地下世界を“破壊”の力で突き進む、ドンキーコングの新しい3Dアクションゲームが登場！\n行く手を阻む敵も、見渡すかぎりの絶景も、唯一無二のパワーで思いのままに壊すことができます。\n \n▼黄金のバナナを求めて、巨大な地下世界へ\n物語の舞台は、深さによって景色が変わる奇妙な地下世界。\n夕日に染まる荒野、植物が群生する原生林、青い空と海が広がるリゾートなど、地下とは思えないほどの雄大な景色の中を、相棒の少女「ポリーン」とともに冒険していきます。\n \n▼敵も地形も、すべてを壊して突き進む\nドンキーコングのパワーで、立ちはだかる敵はもちろん、壁や地面といった地形すらも自由に破壊することができます。\n気になる場所は手当たり次第殴ってみると、思いもよらぬ抜け道や隠されたエリアを発見できるかも？\n \n▼ポリーンの歌声で、DKが大変身！\n「バナンザ」という特別な力を受け継いだポリーンの歌声で、ドンキーコングがシマウマやダチョウの姿に変身！驚異的なスピードで水の上を走ったり、翼を広げて大空を滑空したり、まったく新しいアクションが使えるようになります。",
+    "url": "https://www.nintendo.com/jp/games/switch2/aaaca/index.html",
+    "titlek": "ドンキーコングバナンザ",
+    "nsuid": "70010000096306",
+    "pdate": "2025-04-04 09:00:00",
+    "icode": "AAACA",
+    "hard": "05_BEE",
+    "sform": "BEE_DOWNLOADABLE",
+    "pprice": 8980.0,
+    "dprice": 7980.0,
+    "sdate": "2025.7.17",
+    "sodate": "2025D07B17",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "9f108dc6dded976b74449756bb6dafb244c9114dca62afa3859a487eb2868818",
+    "genre": [
+     "アクション",
+     "アドベンチャー"
+    ],
+    "cero": [
+     "1"
+    ],
+    "cdp": null,
+    "right": "© Nintendo",
+    "vcsdate": null,
+    "amiibo": "1",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": [
+     "70050000059660"
+    ],
+    "cont": null,
+    "pmode": [
+     "TV_MODE",
+     "TABLETOP_MODE",
+     "HANDHELD_MODE"
+    ],
+    "player": [
+     "1~2"
+    ],
+    "lang": [
+     "ja",
+     "en",
+     "fr",
+     "de",
+     "it",
+     "es",
+     "ko",
+     "nl",
+     "ru",
+     "zh_CN",
+     "es_US",
+     "fr_US",
+     "pt_US",
+     "zh_TW",
+     "en_US",
+     "pl",
+     "th"
+    ],
+    "hcopy": [
+     "さえぎるすべてをブチ壊せ！"
+    ],
+    "price": 7980.0,
+    "tr": "1",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 7980.0,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": [
+     "0"
+    ],
+    "nso": [
+     "0"
+    ],
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2025-07-17 00:00:00",
+    "memo": null,
+    "sform_n": "パッケージ版／ダウンロード版",
+    "trisdate": "2025-09-12 23:00:00",
+    "tristat": "1",
+    "sslurl": [
+     "c111819ae2b07f446ab92d64c8d37e9ef8e541e30b687121fa6d5976096b61f9",
+     "b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+     "1db3e042985d95332cb7750d9353a343b33415b12fbb82be6bffbcf0848949c3",
+     "eedd5cf569384e972df7ee8cebb8a84ec86a7ab7f382f3f34b40e2cc4d22b8e1",
+     "760dd462413e23f48dd733041689430bf6446b9f88494c4edee7a44fd86ebabf",
+     "2b26c97324f4f252bfafeb75737a50629f53a9b101594fa6ad8d207876053b77"
+    ],
+    "mvtype": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    "mvname": null,
+    "mvurl": [
+     "https://www.youtube.com/watch?v=EDntdjc39U8",
+     "https://www.youtube.com/watch?v=KgipDuPuBj4",
+     "https://www.youtube.com/watch?v=57WNVgIjwBs",
+     "https://www.youtube.com/watch?v=1soow44ynnk",
+     "https://www.youtube.com/watch?v=TFC_baAHSrA",
+     "https://www.youtube.com/watch?v=Nl6GDmZvrFY",
+     "https://www.youtube.com/watch?v=qeLPodztBa8",
+     "https://www.youtube.com/watch?v=PkswXWRdO6Y",
+     "https://www.youtube.com/watch?v=Q2G5jk2SGxs",
+     "https://www.youtube.com/watch?v=5JtnKeLJajQ",
+     "https://www.youtube.com/watch?v=5D9JooJafeI",
+     "https://www.youtube.com/watch?v=8n2w1XVCQno",
+     "https://www.youtube.com/watch?v=gffHHU8X7g0",
+     "https://www.youtube.com/watch?v=ZiHB3t7HCZw",
+     "https://www.youtube.com/watch?v=W0Yh4MRHjK0",
+     "https://www.youtube.com/watch?v=ofqwhMDrXqs"
+    ],
+    "mvsdates": [
+     "2025-07-03 10:00:00",
+     "2025-11-26 10:00:00",
+     "2025-11-26 10:00:00",
+     "2025-09-13 01:00:00",
+     "2025-07-24 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-06-18 23:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-04-03 00:00:00"
+    ],
+    "mvedates": [
+     "",
+     "2026-02-20 16:59:59",
+     "2026-02-20 16:59:59",
+     "",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59"
+    ],
+    "siurl": "15116592bfc27928a55434047cbd7d760e86d76f39835f20e066feba897970e3",
+    "dcolors": [
+     "090607",
+     "F8CB09",
+     "E1770A"
+    ],
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": [
+     "落下に注意",
+     "世界を自由にかけ回る",
+     "手足や体と連動して操作",
+     "難易度が選べる",
+     "アドベンチャー",
+     "ともだちや家族と集まって",
+     "アクション",
+     "1台の本体でいっしょにあそべる",
+     "近くの人とおすそわけ通信",
+     "ゲームチャットでおすそわけ通信"
+    ],
+    "tags": [
+     "JUMPING:落下に注意",
+     "RUN_AROUND:世界を自由にかけ回る",
+     "MOTION_CONTROL:手足や体と連動して操作",
+     "DIFFICULTY_LEVEL:難易度が選べる",
+     "ADVENTURE:アドベンチャー",
+     "FRIENDS_FAMILY:ともだちや家族と集まって",
+     "ACTION:アクション",
+     "SHARING:1台の本体でいっしょにあそべる",
+     "GAMESHARE_LOCAL:近くの人とおすそわけ通信",
+     "GAMESHARE_GAMECHAT:ゲームチャットでおすそわけ通信"
+    ],
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 7.682228
+   },
+   {
+    "id": "70070000030677",
+    "title": "ドンキーコング バナンザ ＋ ＤＫアイランド＆エメラルドラッシュ セット",
+    "text": "『ドンキーコング バナンザ』ソフト本編と、追加コンテンツ『ＤＫアイランド＆エメラルドラッシュ』のセットです。\n\n■ドンキーコング バナンザ\n巨大な地下世界を“破壊”の力で突き進む、ドンキーコングの新しい3Dアクションゲームが登場！\n行く手を阻む敵も、見渡すかぎりの絶景も、唯一無二のパワーで思いのままに壊すことができます。\n\n▼黄金のバナナを求めて、巨大な地下世界へ\n物語の舞台は、深さによって景色が変わる奇妙な地下世界。\n夕日に染まる荒野、植物が群生する原生林、青い空と海が広がるリゾートなど、地下とは思えないほどの雄大な景色の中を、相棒の少女「ポリーン」とともに冒険していきます。\n\n▼敵も地形も、すべてを壊して突き進む\nドンキーコングのパワーで、立ちはだかる敵はもちろん、壁や地面といった地形すらも自由に破壊することができます。\n気になる場所は手当たり次第殴ってみると、思いもよらぬ抜け道や隠されたエリアを発見できるかも？\n\n▼ポリーンの歌声で、DKが大変身！\n「バナンザ」という特別な力を受け継いだポリーンの歌声で、ドンキーコングがシマウマやダチョウの姿に変身！驚異的なスピードで水の上を走ったり、翼を広げて大空を滑空したり、まったく新しいアクションが使えるようになります。\n\n■ＤＫアイランド＆エメラルドラッシュ\n新たな遊びでさらなる破壊体験！\n本編の進行状況によって２つの新要素を遊ぶことができます。\n\n▼ＤＫアイランド\n相棒のポリーンとともに、ドンキーコングの故郷「ＤＫアイランド」を自由に散策することができます。\n※「ＤＫアイランド」をプレイするには、本編を「レース場の階層」まで進める必要があります。\n\n▼エメラルドラッシュ\n宿敵ヴォイドカンパニーの社員となって、制限時間内にエメラルドを稼ぎまくる新モード「エメラルドラッシュ」にチャレンジできます。\n繰り返しプレイすることで、ＤＫアイランド以外でもエメラルドラッシュが遊べるようになるほか、ドンキーコング＆ポリーンの新衣装やキャラクターフィギュアといった報酬も獲得できます。\n※「エメラルドラッシュ」をプレイするには、本編クリア後に「バナンザの修練」の話を聞いて、「ＤＫアイランド」まで進める必要があります。",
+    "url": null,
+    "titlek": "ドンキーコングバナンザプラスディーケーアイランドアンドエメラルドラッシュセット",
+    "nsuid": "70070000030677",
+    "pdate": "2025-09-12 23:00:00",
+    "icode": "AAACA",
+    "hard": "05_BEE",
+    "sform": "DL_DLC",
+    "pprice": null,
+    "dprice": 9980.0,
+    "sdate": "2025.9.12",
+    "sodate": "2025F09B12",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "f2b265025422cb1f0a47c96f8fc909605f428fd9377d7409a3317e9cca63d330",
+    "genre": null,
+    "cero": [
+     "1"
+    ],
+    "cdp": null,
+    "right": "© Nintendo",
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": [
+     "さえぎるすべてをブチ壊せ！"
+    ],
+    "price": 9980.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 9980.0,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2025-09-12 00:00:00",
+    "memo": null,
+    "sform_n": "ダウンロードソフト（セット商品）",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": [
+     "c111819ae2b07f446ab92d64c8d37e9ef8e541e30b687121fa6d5976096b61f9",
+     "b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+     "1db3e042985d95332cb7750d9353a343b33415b12fbb82be6bffbcf0848949c3",
+     "eedd5cf569384e972df7ee8cebb8a84ec86a7ab7f382f3f34b40e2cc4d22b8e1",
+     "760dd462413e23f48dd733041689430bf6446b9f88494c4edee7a44fd86ebabf",
+     "2b26c97324f4f252bfafeb75737a50629f53a9b101594fa6ad8d207876053b77"
+    ],
+    "mvtype": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    "mvname": null,
+    "mvurl": [
+     "https://www.youtube.com/watch?v=EDntdjc39U8",
+     "https://www.youtube.com/watch?v=KgipDuPuBj4",
+     "https://www.youtube.com/watch?v=57WNVgIjwBs",
+     "https://www.youtube.com/watch?v=1soow44ynnk",
+     "https://www.youtube.com/watch?v=TFC_baAHSrA",
+     "https://www.youtube.com/watch?v=Nl6GDmZvrFY",
+     "https://www.youtube.com/watch?v=qeLPodztBa8",
+     "https://www.youtube.com/watch?v=PkswXWRdO6Y",
+     "https://www.youtube.com/watch?v=Q2G5jk2SGxs",
+     "https://www.youtube.com/watch?v=5JtnKeLJajQ",
+     "https://www.youtube.com/watch?v=5D9JooJafeI",
+     "https://www.youtube.com/watch?v=8n2w1XVCQno",
+     "https://www.youtube.com/watch?v=gffHHU8X7g0",
+     "https://www.youtube.com/watch?v=ZiHB3t7HCZw",
+     "https://www.youtube.com/watch?v=W0Yh4MRHjK0",
+     "https://www.youtube.com/watch?v=ofqwhMDrXqs"
+    ],
+    "mvsdates": [
+     "2025-07-03 10:00:00",
+     "2025-11-26 10:00:00",
+     "2025-11-26 10:00:00",
+     "2025-09-13 01:00:00",
+     "2025-07-24 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-07-17 10:00:00",
+     "2025-06-18 23:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-06-19 10:00:00",
+     "2025-04-03 00:00:00"
+    ],
+    "mvedates": [
+     "",
+     "2026-02-20 16:59:59",
+     "2026-02-20 16:59:59",
+     "",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "2026-05-14 16:59:59",
+     "",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59",
+     "2026-06-18 16:59:59"
+    ],
+    "siurl": null,
+    "dcolors": [
+     "030202",
+     "FFFFFF",
+     "939097"
+    ],
+    "sctg": "bundle",
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": "2025-05-13",
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 5.980695
+   }
+  ]
+ },
+ "q:あつまれ どうぶつの森": {
+  "total": 13,
+  "items": [
+   {
+    "id": "70010000027618",
+    "title": "あつまれ どうぶつの森",
+    "text": "現実と同じ時間が流れる世界で、自由気ままな毎日を過ごす「どうぶつの森」シリーズ。\n釣りやムシとり、ガーデニングなどアウトドアな遊びから、お部屋づくり・ファッションまで様々な趣味を、１年を通してお楽しみいただけます。\n\n今作では「たぬき開発」のプロデュースする「無人島移住パッケージプラン」で無人島に移住し、まったくゼロからの新生活が始まります。\n\nとはいえ、何からはじめればいいか…と悩んでしまうあなたも、暮らしのことは、「たぬき開発」がしっかりサポートしますので、ご安心を。\nいっしょに移住をスタートしたどうぶつたちとも、暮らしを通して仲良くなれるかもしれません。\n\n生活に必要な道具や家具は、枝や石ころなど、島でとれるものを材料として、DIY（Do It Yourself）で手作りできます。\n家具は、屋内はもちろん屋外に飾ることも。思い思いの暮らしをアレンジしてください。\n\n今作では、同じ島の住人同士、最大4人で同時にプレイすることができます。\nインターネット/ローカル通信では、最大8人で誰かの島におでかけできます。\n\n365日、さまざまな表情を見せるこの島で、のんびりするもよし、ワイルドに暮らすもよし。\nあなたはどんな風に過ごしますか？",
+    "url": "https://www.nintendo.co.jp/switch/acbaa/index.html",
+    "titlek": "アツマレドウブツノモリ",
+    "nsuid": "70010000027618",
+    "pdate": "2020-02-06 17:00:00",
+    "icode": "ACBAA",
+    "hard": "1_HAC",
+    "sform": "HAC_DOWNLOADABLE",
+    "pprice": 6578.0,
+    "dprice": 6578.0,
+    "sdate": "2020.3.20",
+    "sodate": "2020B03B20",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "e607c120cab2c59c5ebb491deaa1095e750ad795e8e1129c8f4f4f5bdefc6a92",
+    "genre": [
+     "コミュニケーション"
+    ],
+    "cero": [
+     "1"
+    ],
+    "cdp": null,
+    "right": "©2020 Nintendo",
+    "vcsdate": null,
+    "amiibo": "1",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": [
+     "70050000019981",
+     "70050000029680"
+    ],
+    "cont": [
+     "SWITCH_PRO_CONTROLLER"
+    ],
+    "pmode": [
+     "TV_MODE",
+     "TABLETOP_MODE",
+     "HANDHELD_MODE",
+     "MEMBERSHIP_ONLINE_PLAY"
+    ],
+    "player": [
+     "1~4"
+    ],
+    "lang": [
+     "ja",
+     "en",
+     "fr",
+     "de",
+     "it",
+     "es",
+     "ko",
+     "nl",
+     "ru",
+     "zh_CN",
+     "es_US",
+     "fr_US",
+     "zh_TW",
+     "en_US"
+    ],
+    "hcopy": [
+     "無人島ではじまる、新生活。"
+    ],
+    "price": 6578.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 6578.0,
+    "nplayer": [
+     "1~8"
+    ],
+    "lplayer": [
+     "1~8"
+    ],
+    "apps": [
+     "0"
+    ],
+    "nso": [
+     "1"
+    ],
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2020-03-20 00:00:00",
+    "memo": null,
+    "sform_n": "パッケージ版／ダウンロード版",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": [
+     "7dc782cd68be05144f7d68b7af189275847efb1e46df2af955cdb314e0fc37b1",
+     "484bb83b25a7e4c0f7e245a704efdb0e0156054f2466094b81db15ccbcc0e5bd",
+     "39228acb1eae1fd85180d362ee94517f6fa2e71d8ab931df56270bd35238ee3e",
+     "f9785b6b6e34a94c7faaa28957ffc1cce8f425cc8cc6af88644b46a089c72170",
+     "47a1dedf8adb07be5bf5720f0dde27f71e36efcc93fe5aae0964a7aa1c835341",
+     "646759ec3f0fc734c5530fbb9ff6ba178633eb0829f53f01de166ec2087d1e29"
+    ],
+    "mvtype": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    "mvname": [
+     "あつまれ どうぶつの森 Direct 2020.2.20 無人島生活をくわしくご紹介",
+     "2022-2023冬 CM 『あつまれ どうぶつの森』篇 [Nintendo Switch]",
+     "あつまれ どうぶつの森 TVCM 新しい楽しみ 秋景色篇",
+     "あつまれ どうぶつの森 TVCM 新しい楽しみ 冬景色篇",
+     "あつまれ どうぶつの森 追加コンテンツ あつまれ どうぶつの森 ハッピーホームパラダイス TVCM",
+     "あつまれ どうぶつの森 Direct 2021.10.15",
+     "『あつまれ どうぶつの森』とつながる amiiboカード【サンリオキャラクターズコラボ】",
+     "あつまれ どうぶつの森 × スーパーマリオブラザーズ35周年 [Nintendo Direct 2021.2.18]",
+     "[2021.1.28 配信] あつまれ どうぶつの森 無料アップデート",
+     "[2020.11.19 配信] あつまれ どうぶつの森 冬の無料アップデート",
+     "[2020.9.30 配信] あつまれ どうぶつの森 秋の無料アップデート",
+     "[2020.7.30 配信] あつまれ どうぶつの森 夏の無料アップデート 第2弾",
+     "[2020.7.3 配信] あつまれ どうぶつの森 夏の無料アップデート",
+     "[2020.4.23 配信] あつまれ どうぶつの森 無料アップデートのお知らせ",
+     "あつまれ どうぶつの森 [Nintendo Direct mini 2020.3.26]"
+    ],
+    "mvurl": [
+     "https://www.youtube.com/watch?v=tZMxxBRVvdo",
+     "https://www.youtube.com/watch?v=ewaIgoshD8U",
+     "https://www.youtube.com/watch?v=_rRdFPVwh0I",
+     "https://www.youtube.com/watch?v=yVgPrObdmrw",
+     "https://www.youtube.com/watch?v=ZRJbvqr8BPE",
+     "https://www.youtube.com/watch?v=CHw-v4VhZ9A",
+     "https://www.youtube.com/watch?v=ijDsem1Y2I4",
+     "https://www.youtube.com/watch?v=cr3uwnFLH8s",
+     "https://www.youtube.com/watch?v=S5644HorvxI",
+     "https://www.youtube.com/watch?v=_M-oC8Emh6M",
+     "https://www.youtube.com/watch?v=sPrbobNdeI0",
+     "https://www.youtube.com/watch?v=ivcuBISsDhk",
+     "https://www.youtube.com/watch?v=1oieWoaZ3_k",
+     "https://www.youtube.com/watch?v=bJKGj7PLG0Q",
+     "https://www.youtube.com/watch?v=AHWC1A1UZOo",
+     "https://www.youtube.com/watch?v=QfljxrVs5yc",
+     "https://www.youtube.com/watch?v=8EN-QXwRP2k"
+    ],
+    "mvsdates": [
+     "2026-01-15 10:00:00",
+     "2025-10-30 22:00:00",
+     "2020-02-21 12:00:00",
+     "2022-11-18 10:00:00",
+     "2021-11-12 10:00:00",
+     "2021-11-12 10:00:00",
+     "2021-11-12 10:00:00",
+     "2021-10-16 00:00:00",
+     "2021-02-26 06:00:00",
+     "2021-02-18 08:00:00",
+     "2021-01-27 10:00:00",
+     "2020-11-18 11:00:00",
+     "2020-09-25 22:00:00",
+     "2020-07-29 12:00:00",
+     "2020-06-25 22:00:00",
+     "2020-04-21 22:00:00",
+     "2020-03-26 23:00:00"
+    ],
+    "mvedates": [
+     "2026-07-14 16:59:59",
+     "",
+     "",
+     "2023-02-17 16:59:59",
+     "2022-02-10 16:59:59",
+     "2022-02-10 16:59:59",
+     "2022-02-10 16:59:59"
+    ],
+    "siurl": "ee827d6ff0ec5159fd3e5298e2a646aa34a8581c8271fe083acc8c1fd0b89c03",
+    "dcolors": [
+     "6EC4FE",
+     "402C20",
+     "FDFE02"
+    ],
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": [
+     "オンラインで協力",
+     "キャラクターカスタマイズ",
+     "目的はあなた次第",
+     "オンラインでフレンドと",
+     "ともだちや家族と集まって",
+     "コミュニケーション",
+     "1台の本体でいっしょにあそべる",
+     "本体を持ちよってあそべる"
+    ],
+    "tags": [
+     "ONLINE_COOP:オンラインで協力",
+     "CHARACTER_CUSTOMIZE:キャラクターカスタマイズ",
+     "CHOOSE_PATH:目的はあなた次第",
+     "FRIEND_MATCHING:オンラインでフレンドと",
+     "FRIENDS_FAMILY:ともだちや家族と集まって",
+     "COMMUNICATION:コミュニケーション",
+     "SHARING:1台の本体でいっしょにあそべる",
+     "LOCAL_CONNECTION:本体を持ちよってあそべる"
+    ],
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 7.939403
+   },
+   {
+    "id": "70010000027618_2",
+    "title": "あつまれ　どうぶつの森",
+    "text": null,
+    "url": "https://www.nintendo.co.jp/switch/acbaa/index.html",
+    "titlek": "アツマレドウブツノモリ",
+    "nsuid": null,
+    "pdate": "1900-01-01 00:00:00",
+    "icode": null,
+    "hard": null,
+    "sform": null,
+    "pprice": null,
+    "dprice": null,
+    "sdate": "2020.3.20",
+    "sodate": "2020B03B20",
+    "ssitu": "not_found",
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.co.jp/data/img/hero/switch_mori_210322_A_m.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": null,
+    "yomi": null,
+    "sicon": null,
+    "n3ds": null,
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": null,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": null,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": null,
+    "dsdate": "2020-03-20 00:00:00",
+    "memo": null,
+    "sform_n": null,
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": null,
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 6.2057085
+   },
+   {
+    "id": "70010000027618_3",
+    "title": "あつまれ　どうぶつの森",
+    "text": null,
+    "url": "https://www.nintendo.co.jp/switch/acbaa/index.html",
+    "titlek": "アツマレドウブツノモリ",
+    "nsuid": null,
+    "pdate": "1900-01-01 00:00:00",
+    "icode": null,
+    "hard": null,
+    "sform": null,
+    "pprice": null,
+    "dprice": null,
+    "sdate": "2020.3.20",
+    "sodate": "2020B03B20",
+    "ssitu": "not_found",
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.co.jp/data/img/hero/switch_mori_210322_B_m.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": null,
+    "yomi": null,
+    "sicon": null,
+    "n3ds": null,
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": null,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": null,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": null,
+    "dsdate": "2020-03-20 00:00:00",
+    "memo": null,
+    "sform_n": null,
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": null,
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 6.2057085
+   },
+   {
+    "id": "70050000029680",
+    "title": "あつまれ どうぶつの森 ハッピーホームパラダイス",
+    "text": "『あつまれ どうぶつの森 ハッピーホームパラダイス』は、『どうぶつの森』シリーズの大きな魅力のひとつ「家づくり」をとことん楽しめる『あつまれ どうぶつの森』の有料追加コンテンツです。\nリゾート地で別荘建築を手がける「タクミライフ」のスタッフとなり、どうぶつたちの別荘を作ります。理想の暮らしのテーマを聞いて、地形選びや内装、家の外観、庭など、まるごとコーディネートし、素敵な別荘を作りあげましょう。\n経験を積むことで、仕切り壁やライト、環境音、部屋の広さの調節など、内装をアレンジするさまざまな技術が身についたり、一つの家に2人のどうぶつで暮らす「ハウスシェア」など、暮らしのスタイルの提案もできるようになります。\n更には、学校・レストランなど、大きな施設の設計にチャレンジすることも。\n\n自分の手がけた施工事例は、「ツクッター」を通じてインターネット上で公開したり、他の人が公開している事例を見学しにいくこともできます。\n※Nintendo Switch Online（有料）への加入が必要となります。\n\n本作は「amiibo（どうぶつの森シリーズ）」に対応しています。特定のどうぶつを呼び出して別荘を作ったり、作った別荘に招待したりすることができます。amiiboを使えば、「たぬきち」「しずえ」など、通常はリゾート地を訪れることがないどうぶつたちの別荘も作ることができます。\n\n※Nintendo Switch本体の１つの島に、複数人で住んでいる場合、島に住む誰かが『あつまれ どうぶつの森 ハッピーホームパラダイス』を購入すれば、島に暮らす全員が、それぞれ別のセーブデータで遊ぶことができます（購入されたアカウントの「いつも遊ぶ本体」で遊ぶ場合に限ります）。",
+    "url": "https://www.nintendo.co.jp/switch/acbaa/happyhomeparadise/index.html",
+    "titlek": "アツマレドウブツノモリハッピーホームパラダイス",
+    "nsuid": "70050000029680",
+    "pdate": "2021-10-16 00:00:00",
+    "icode": "ACBAA",
+    "hard": "1_HAC",
+    "sform": "DLC",
+    "pprice": null,
+    "dprice": 2500.0,
+    "sdate": "2021.11.5",
+    "sodate": "2021F11A05",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "e5bec3e60de82b5ba4624aac9ec53affd8740e4cbb08b5ebcd10ff3c9661ad56",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": "©Nintendo",
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": [
+     "どうぶつたちの理想を叶える別荘づくり。コーディネートスタッフ募集中！"
+    ],
+    "price": 2500.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 2500.0,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2021-11-05 00:00:00",
+    "memo": null,
+    "sform_n": "追加コンテンツ",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": [
+     "94b2abe173a0301031b998c5dfaddb0f4d74d7e04862b0929a20c8cf3f4fbbd2",
+     "8f8b621611e955de3964c3375f696fed7df4d1eba5aa8b55e6e47d730e3d2dfb",
+     "da7fc0c8b609123c4fd3aca179be4e0f3a65844fb12f6676da5bd9e3dbf49f85",
+     "55443d0d198bc0238c28824de9e52c9484022fd3be36f5643d18f1611250fac4",
+     "3a50a83ac829c659fd3b706dbc9b216bfeb35c53b9c7c761eb274552f532c444",
+     "f72ac85959a0f4836f369a7af08a8c98df015240d140e2c0009a43ad7c4604e5"
+    ],
+    "mvtype": [
+     "2"
+    ],
+    "mvname": [
+     "あつまれ どうぶつの森 追加コンテンツ あつまれ どうぶつの森 ハッピーホームパラダイス 紹介映像",
+     "あつまれ どうぶつの森 追加コンテンツ あつまれ どうぶつの森 ハッピーホームパラダイス TVCM"
+    ],
+    "mvurl": [
+     "https://www.youtube.com/watch?v=3RLkkBXzv5k"
+    ],
+    "mvsdates": [
+     "2021-10-16 00:00:00"
+    ],
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": [
+     "F2FCFC",
+     "3274F4",
+     "8B512D"
+    ],
+    "sctg": "aoc",
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 5.9609127
+   }
+  ]
+ },
+ "q:スプラトゥーン3": {
+  "total": 8,
+  "items": [
+   {
+    "id": "70010000046394",
+    "title": "スプラトゥーン3",
+    "text": "ヒトの姿に変身する不思議なイカたちによる、アクションシューティングがパワーアップして登場！\n4対4のチームに分かれて、地面を塗った面積で勝敗を決める基本的なルールはそのままに、新たなブキやスペシャルウェポン、バトルアクションが追加。\nオンラインでフレンドや見知らぬ人と対戦できることはもちろん、本体を持ち寄って仲間と顔を合わせての対戦も可能。\nよりダイナミックになったナワバリバトルで、存分にインクを塗りたくれ！",
+    "url": "https://www.nintendo.co.jp/switch/av5ja/index.html",
+    "titlek": "スプラトゥーン3",
+    "nsuid": "70010000046394",
+    "pdate": "2022-04-22 22:00:00",
+    "icode": "AV5JA",
+    "hard": "1_HAC",
+    "sform": "HAC_DOWNLOADABLE",
+    "pprice": 6578.0,
+    "dprice": 6500.0,
+    "sdate": "2022.9.9",
+    "sodate": "2022F09A09",
+    "ssitu": "onsale",
+    "maker": "任天堂",
+    "iurl": "be6eb6c8e642eb104ab329de6fb840c0ba27106659d4c1ba054a38208f3200aa",
+    "genre": [
+     "アクション",
+     "シューティング"
+    ],
+    "cero": [
+     "1"
+    ],
+    "cdp": null,
+    "right": "©Nintendo",
+    "vcsdate": null,
+    "amiibo": "1",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": [
+     "70070000016033",
+     "70070000023169"
+    ],
+    "cont": [
+     "SWITCH_PRO_CONTROLLER"
+    ],
+    "pmode": [
+     "TV_MODE",
+     "TABLETOP_MODE",
+     "HANDHELD_MODE",
+     "MEMBERSHIP_ONLINE_PLAY"
+    ],
+    "player": [
+     "1"
+    ],
+    "lang": [
+     "ja",
+     "en",
+     "fr",
+     "de",
+     "it",
+     "es",
+     "ko",
+     "nl",
+     "ru",
+     "zh_CN",
+     "es_US",
+     "fr_US",
+     "zh_TW",
+     "en_US"
+    ],
+    "hcopy": [
+     "大自然で！大都会で！",
+     "さらに広がるナワバリバトル！"
+    ],
+    "price": 6500.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 6500.0,
+    "nplayer": [
+     "2~8"
+    ],
+    "lplayer": [
+     "2~8"
+    ],
+    "apps": [
+     "0"
+    ],
+    "nso": [
+     "1"
+    ],
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2022-09-09 00:00:00",
+    "memo": null,
+    "sform_n": "パッケージ版／ダウンロード版",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": [
+     "35c22829b4226bb96a59f3945759ad001bab2cc7745dcff0db50099694f75681",
+     "ca1c9fed48b7d2906855956a53f6fe3eba6d868f4d5a22a2376e5740111f01a6",
+     "e67088f57a0775b090824fb7fa38b5dc450dfca24fbadf237081c1a5783abe38",
+     "0acb7055768b4b910439bf79d4b9baf50a0aafe0d97db389fe3b1c5508faab54",
+     "9c325e78365434f55d314bf87d60bd8f33a191aeb1f0eee6aa20773bbce7904a",
+     "209b5fe1ef2d3eb422b1b0a268f953254706e116e87022cb234834e704d2c092"
+    ],
+    "mvtype": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    "mvname": [
+     "スプラトゥーン3 紹介映像",
+     "スプラトゥーン3 2023冬 Chill Season 【ABXY / Counter Stop】 PV",
+     "amiibo × スプラトゥーン3 紹介映像 [フウカ／ウツホ／マンタロー]",
+     "スプラトゥーン3 エキスパンション・パス　サイド・オーダー [Nintendo Direct 2023.9.14]",
+     "【スプラトゥーン3】 すりみ連合PV 「再見オネノネノン」",
+     "【スプラトゥーン3】 すりみ連合PV 「鉄槌ピシャゲルド」",
+     "スプラトゥーン3 2023秋 Drizzle Season",
+     "スプラトゥーン3  [Nintendo Direct 2023.6.21]",
+     "スプラトゥーン3 2023夏 Sizzle Season",
+     "スプラトゥーン3 BGMレコーディング映像4 シオカラーズ 「シオカゼの星」",
+     "スプラトゥーン3 BGMレコーディング映像3 ω-3 「運鈍根」「過言（変異）」「峨々」",
+     "【スプラトゥーン3】シオカラーズ feat. RANOMAT PV「春風とペトリコール」",
+     "【スプラトゥーン3】シオカラーズPV「BRANDNEW HOMETOWN～ それより明日の話を～」",
+     "【スプラトゥーン3】シオカラーズPV「ハイカラシンカ'23」",
+     "スプラトゥーン3 BGMレコーディング映像2",
+     "スプラトゥーン3 BGMレコーディング映像 C-Side 「Clickbait」",
+     "スプラトゥーン3 エキスパンション・パス [Nintendo Direct 2023.2.9]",
+     "スプラトゥーン3 これからはじめるサーモンラン",
+     "amiibo × スプラトゥーン3 紹介映像",
+     "スプラトゥーン3 2022冬 Chill Season"
+    ],
+    "mvurl": [
+     "https://www.youtube.com/watch?v=z0MZh-cUNiA",
+     "https://www.youtube.com/watch?v=CG0HF7DjQzI",
+     "https://www.youtube.com/watch?v=o2WuIrkKXPw",
+     "https://www.youtube.com/watch?v=rF9CLKKVOJ4",
+     "https://www.youtube.com/watch?v=5sacsm4SV8Q",
+     "https://www.youtube.com/watch?v=bgCjtExCUGU",
+     "https://www.youtube.com/watch?v=ijrMlmi8YQo",
+     "https://www.youtube.com/watch?v=rOd7uHiEp9s",
+     "https://www.youtube.com/watch?v=P19KwFXCYaM",
+     "https://www.youtube.com/watch?v=SaFu-Ijd8Uw",
+     "https://www.youtube.com/watch?v=9W8kfqyH4C4",
+     "https://www.youtube.com/watch?v=WWuM3rNVYvA",
+     "https://www.youtube.com/watch?v=7X1x5rEO_-Q",
+     "https://www.youtube.com/watch?v=HkAGrV-8GXA",
+     "https://www.youtube.com/watch?v=e0lASrMKRfo",
+     "https://www.youtube.com/watch?v=Pf8P2nHpZH4",
+     "https://www.youtube.com/watch?v=IdoPBO8blUs",
+     "https://www.youtube.com/watch?v=1gymI_FZF1g",
+     "https://www.youtube.com/watch?v=USe7w0c9-Qg",
+     "https://www.youtube.com/watch?v=ciIVNLiQj-A"
+    ],
+    "mvsdates": [
+     "2022-08-29 10:00:00",
+     "2024-12-11 12:00:00",
+     "2024-12-10 12:00:00",
+     "2024-11-13 12:00:00",
+     "2024-10-15 12:00:00",
+     "2024-08-20 17:00:00",
+     "2024-08-20 17:00:00",
+     "2024-07-19 13:00:00",
+     "2024-05-16 22:00:00",
+     "2024-03-21 18:00:00",
+     "2024-03-19 18:00:00",
+     "2024-03-18 18:00:00",
+     "2024-02-13 22:00:00",
+     "2024-02-13 22:00:00",
+     "2023-11-16 07:00:00",
+     "2023-10-18 21:00:00",
+     "2023-09-15 00:00:00",
+     "2023-09-11 18:00:00",
+     "2023-08-25 18:00:00",
+     "2023-08-17 22:00:00"
+    ],
+    "mvedates": null,
+    "siurl": "ee5adc6442981f34d5504abfb624907040813f1bb33b8bd7e25cf33f46b4c8ed",
+    "dcolors": [
+     "734BFD",
+     "FEFC3C",
+     "F8F6EF"
+    ],
+    "sctg": "dl_soft",
+    "iarc": null,
+    "tag_name": [
+     "シューティング",
+     "手足や体と連動して操作",
+     "オンラインで対戦",
+     "オンラインで協力",
+     "キャラクターカスタマイズ",
+     "オンラインでフレンドと",
+     "3人称視点",
+     "ともだちや家族と集まって",
+     "アクション",
+     "本体を持ちよってあそべる"
+    ],
+    "tags": [
+     "SHOOTING:シューティング",
+     "MOTION_CONTROL:手足や体と連動して操作",
+     "ONLINE_BATTLE:オンラインで対戦",
+     "ONLINE_COOP:オンラインで協力",
+     "CHARACTER_CUSTOMIZE:キャラクターカスタマイズ",
+     "FRIEND_MATCHING:オンラインでフレンドと",
+     "THIRD_PERSON:3人称視点",
+     "FRIENDS_FAMILY:ともだちや家族と集まって",
+     "ACTION:アクション",
+     "LOCAL_CONNECTION:本体を持ちよってあそべる"
+    ],
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": 0.0,
+    "score": 6.7633295
+   },
+   {
+    "id": "4094",
+    "title": "Nintendo Switch（有機ELモデル） スプラトゥーン3エディション",
+    "text": null,
+    "url": "https://www.nintendo.com/jp/hardware/detail/switch-oled/splatoon3/index.html",
+    "titlek": "にんてんどーすいっち　１　ゆうきいーえるもでる　すぷらとぅーん３すりーえでぃしょん",
+    "nsuid": null,
+    "pdate": "2022-07-06 22:00:00",
+    "icode": null,
+    "hard": "1_HAC",
+    "sform": "hard",
+    "pprice": 38980.0,
+    "dprice": null,
+    "sdate": "2022.8.26",
+    "sodate": "2022D08C26",
+    "ssitu": "not_found",
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.co.jp/data/img/hero/switch_hard_splatoon3.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": 38980.0,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": 38980.0,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2022-08-26 00:00:00",
+    "memo": null,
+    "sform_n": "本体",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": null,
+    "sctg": null,
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 4.237748
+   },
+   {
+    "id": "4095",
+    "title": "Nintendo Switch Proコントローラー スプラトゥーン3エディション",
+    "text": null,
+    "url": "https://www.nintendo.co.jp/hardware/detail/switch-oled/splatoon3/index.html",
+    "titlek": "にんてんどーすいっち　２　ぷろこんとろーらー　すぷらとぅーん３すりーえでぃしょん",
+    "nsuid": null,
+    "pdate": "2022-07-06 22:00:00",
+    "icode": null,
+    "hard": "1_HAC",
+    "sform": "accessory",
+    "pprice": 8228.0,
+    "dprice": null,
+    "sdate": "2022.8.26",
+    "sodate": "2022D08C26",
+    "ssitu": "not_found",
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.co.jp/data/img/hero/switch_controller_splatoon3.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": null,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": null,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2022-08-26 00:00:00",
+    "memo": null,
+    "sform_n": "周辺機器",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": null,
+    "sctg": null,
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 3.7354097
+   },
+   {
+    "id": "4096",
+    "title": "Nintendo Switchキャリングケース スプラトゥーン3エディション（画面保護シート付き）",
+    "text": null,
+    "url": "https://www.nintendo.co.jp/hardware/detail/switch-oled/splatoon3/index.html",
+    "titlek": "にんてんどーすいっち　３　きゃりんぐけーす　すぷらとぅーん３すりーえでぃしょん　がめんほごしーとつき",
+    "nsuid": null,
+    "pdate": "2022-07-06 22:00:00",
+    "icode": null,
+    "hard": "1_HAC",
+    "sform": "accessory",
+    "pprice": 2728.0,
+    "dprice": null,
+    "sdate": "2022.8.26",
+    "sodate": "2022D08C26",
+    "ssitu": "not_found",
+    "maker": "任天堂",
+    "iurl": "https://www.nintendo.co.jp/data/img/hero/switch_carse_splatoon3.jpg",
+    "genre": null,
+    "cero": null,
+    "cdp": null,
+    "right": null,
+    "vcsdate": null,
+    "amiibo": "0",
+    "yomi": null,
+    "sicon": null,
+    "n3ds": [
+     "0"
+    ],
+    "sprice": null,
+    "ssdate": null,
+    "sedate": null,
+    "cnsuid": null,
+    "cont": null,
+    "pmode": null,
+    "player": null,
+    "lang": null,
+    "hcopy": null,
+    "price": null,
+    "tr": "0",
+    "series": null,
+    "sale_flg": "0",
+    "current_price": null,
+    "nplayer": null,
+    "lplayer": null,
+    "apps": null,
+    "nso": null,
+    "drate": [
+     "0"
+    ],
+    "dsdate": "2022-08-26 00:00:00",
+    "memo": null,
+    "sform_n": "周辺機器",
+    "trisdate": null,
+    "tristat": null,
+    "sslurl": null,
+    "mvtype": null,
+    "mvname": null,
+    "mvurl": null,
+    "mvsdates": null,
+    "mvedates": null,
+    "siurl": null,
+    "dcolors": null,
+    "sctg": null,
+    "iarc": null,
+    "tag_name": null,
+    "tags": null,
+    "dvcsdate": null,
+    "url2": null,
+    "upgrade": null,
+    "score": 3.733856
+   }
+  ]
+ },
+ "all_total": 37069,
+ "hac_total": 30415,
+ "counts": {
+  "hard": [
+   [
+    "\"1_HAC\"",
+    894
+   ],
+   [
+    "\"05_BEE\"",
+    594
+   ],
+   [
+    "\"9_amiibo\"",
+    9
+   ],
+   [
+    "\"3_smartphone\"",
+    2
+   ],
+   [
+    "\"9_other\"",
+    1
+   ]
+  ],
+  "sform": [
+   [
+    "\"DLC\"",
+    525
+   ],
+   [
+    "\"HAC_DL\"",
+    519
+   ],
+   [
+    "\"DL_DLC\"",
+    199
+   ],
+   [
+    "\"BEE_DL\"",
+    117
+   ],
+   [
+    "\"BEE_DOWNLOADABLE\"",
+    56
+   ],
+   [
+    "\"HAC_DOWNLOADABLE\"",
+    32
+   ],
+   [
+    "\"BEE_CARD\"",
+    15
+   ],
+   [
+    "null",
+    14
+   ],
+   [
+    "\"HAC_CARD\"",
+    10
+   ],
+   [
+    "\"am_mtr\"",
+    3
+   ],
+   [
+    "\"am_zelda\"",
+    2
+   ],
+   [
+    "\"am_rockman\"",
+    2
+   ],
+   [
+    "\"hard-soft\"",
+    2
+   ],
+   [
+    "\"app\"",
+    2
+   ],
+   [
+    "\"accessory\"",
+    1
+   ],
+   [
+    "\"BEE_GC\"",
+    1
+   ]
+  ],
+  "sform_n": [
+   [
+    "\"ダウンロードソフト\"",
+    636
+   ],
+   [
+    "\"追加コンテンツ\"",
+    525
+   ],
+   [
+    "\"ダウンロードソフト（セット商品）\"",
+    199
+   ],
+   [
+    "\"パッケージ版／ダウンロード版\"",
+    87
+   ],
+   [
+    "\"パッケージ版\"",
+    25
+   ],
+   [
+    "null",
+    15
+   ],
+   [
+    "\"メトロイドシリーズ\"",
+    3
+   ],
+   [
+    "\"ゼルダの伝説シリーズ\"",
+    2
+   ],
+   [
+    "\"ロックマンシリーズ\"",
+    2
+   ],
+   [
+    "\"本体＋ソフト\"",
+    2
+   ],
+   [
+    "\"iOS/Android\"",
+    2
+   ],
+   [
+    "\"周辺機器\"",
+    1
+   ],
+   [
+    "\"パッケージ版／ダウンロード版（セット商品）\"",
+    1
+   ]
+  ],
+  "ssitu": [
+   [
+    "\"onsale\"",
+    1133
+   ],
+   [
+    "\"unreleased\"",
+    168
+   ],
+   [
+    "\"not_found\"",
+    88
+   ],
+   [
+    "\"preorder\"",
+    79
+   ],
+   [
+    "\"sales_termination\"",
+    30
+   ],
+   [
+    "null",
+    2
+   ]
+  ],
+  "cdp": [
+   [
+    "null",
+    996
+   ],
+   [
+    "[\"16\"]",
+    77
+   ],
+   [
+    "[\"11\"]",
+    76
+   ],
+   [
+    "[\"3\"]",
+    55
+   ],
+   [
+    "[\"13\"]",
+    51
+   ],
+   [
+    "[\"2\", \"3\"]",
+    34
+   ],
+   [
+    "[\"14\"]",
+    24
+   ],
+   [
+    "[\"31\"]",
+    21
+   ],
+   [
+    "[\"3\", \"6\"]",
+    16
+   ],
+   [
+    "[\"10\"]",
+    15
+   ],
+   [
+    "[\"2\"]",
+    11
+   ],
+   [
+    "[\"19\"]",
+    9
+   ],
+   [
+    "[\"3\", \"11\"]",
+    9
+   ],
+   [
+    "[\"12\"]",
+    7
+   ],
+   [
+    "[\"2\", \"3\", \"6\"]",
+    6
+   ],
+   [
+    "[\"6\"]",
+    5
+   ],
+   [
+    "[\"18\"]",
+    4
+   ],
+   [
+    "[\"10\", \"13\"]",
+    4
+   ],
+   [
+    "[\"3\", \"11\", \"12\"]",
+    4
+   ],
+   [
+    "[\"11\", \"12\"]",
+    4
+   ],
+   [
+    "[\"14\", \"19\"]",
+    4
+   ],
+   [
+    "[\"13\", \"18\"]",
+    4
+   ],
+   [
+    "[\"13\", \"26\"]",
+    4
+   ],
+   [
+    "[\"2\", \"3\", \"5\", \"6\", \"8\"]",
+    3
+   ],
+   [
+    "[\"3\", \"12\"]",
+    3
+   ]
+  ],
+  "cont": [
+   [
+    "null",
+    818
+   ],
+   [
+    "[\"SWITCH_PRO_CONTROLLER\"]",
+    682
+   ]
+  ],
+  "pmode": [
+   [
+    "null",
+    800
+   ],
+   [
+    "[\"TV_MODE\", \"TABLETOP_MODE\", \"HANDHELD_M",
+    681
+   ],
+   [
+    "[\"TV_MODE\", \"TABLETOP_MODE\"]",
+    6
+   ],
+   [
+    "[\"TABLETOP_MODE\", \"HANDHELD_MODE\"]",
+    4
+   ],
+   [
+    "[\"HANDHELD_MODE\"]",
+    4
+   ],
+   [
+    "[\"TV_MODE\", \"TABLETOP_MODE\", \"MEMBERSHIP",
+    3
+   ],
+   [
+    "[\"TV_MODE\", \"HANDHELD_MODE\"]",
+    1
+   ],
+   [
+    "[\"TV_MODE\"]",
+    1
+   ]
+  ],
+  "sodate": [
+   [
+    "\"2026G12A04\"",
+    226
+   ],
+   [
+    "\"2026F11C26\"",
+    154
+   ],
+   [
+    "\"2026G12A03\"",
+    150
+   ],
+   [
+    "\"2026F11B12\"",
+    144
+   ],
+   [
+    "\"2026G12A10\"",
+    140
+   ],
+   [
+    "\"2026F11A05\"",
+    135
+   ],
+   [
+    "\"2026F11B19\"",
+    110
+   ],
+   [
+    "\"2026G12B17\"",
+    48
+   ],
+   [
+    "\"2027A01C28\"",
+    33
+   ],
+   [
+    "\"2027Z\"",
+    26
+   ],
+   [
+    "\"2026G12C24\"",
+    23
+   ],
+   [
+    "\"2026G12A01\"",
+    20
+   ],
+   [
+    "\"2027A01B14\"",
+    14
+   ],
+   [
+    "\"2026F11A06\"",
+    13
+   ],
+   [
+    "\"2026F11A10\"",
+    12
+   ],
+   [
+    "\"2026F11C27\"",
+    11
+   ],
+   [
+    "\"2027G12C31\"",
+    9
+   ],
+   [
+    "\"2027D\"",
+    9
+   ],
+   [
+    "\"2027A01A07\"",
+    9
+   ],
+   [
+    "\"2026F11B18\"",
+    9
+   ],
+   [
+    "\"Z\"",
+    8
+   ],
+   [
+    "\"2027A02A04\"",
+    8
+   ],
+   [
+    "\"2027A01C21\"",
+    8
+   ],
+   [
+    "\"2026F11B13\"",
+    8
+   ],
+   [
+    "\"2027C05B14\"",
+    7
+   ]
+  ],
+  "upgrade": [
+   [
+    "0.0",
+    1388
+   ],
+   [
+    "null",
+    69
+   ],
+   [
+    "1.0",
+    43
+   ]
+  ]
+ },
+ "img": {
+  "no_iurl": 58,
+  "no_siurl": 784,
+  "iurl": 1442,
+  "siurl": 716
+ }
+}
