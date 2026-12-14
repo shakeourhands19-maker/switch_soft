@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T11:27:49+09:00",
+ "run": "2026-12-14T18:30:39+09:00",
  "tried": [
   {
    "hard": "1_HAC",
@@ -14,22 +14,22 @@
   },
   {
    "hard": "05_BEE",
-   "sform_filter_total": 256,
+   "sform_filter_total": 259,
    "package_share": 1.0
   },
   {
    "hard": "05_BEE",
    "mode": "sform",
-   "count": 256,
-   "total": 256
+   "count": 259,
+   "total": 259
   }
  ],
- "raw": 2185,
- "switch_items": 2185,
- "package_detected": 2165,
- "used": 2165,
- "new": 0,
- "total": 2165,
+ "raw": 2188,
+ "switch_items": 2188,
+ "package_detected": 2168,
+ "used": 2168,
+ "new": 4,
+ "total": 2169,
  "keys": {
   "id": 500,
   "title": 500,
@@ -169,7 +169,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 711.09937
+   "score": 709.1277
   },
   {
    "id": "4889",
@@ -241,7 +241,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 711.09937
+   "score": 709.1277
   },
   {
    "id": "4896",
@@ -313,7 +313,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2822.1943
+   "score": 2813.0767
   },
   {
    "id": "4811",
@@ -385,7 +385,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2819.515
+   "score": 2810.4133
   },
   {
    "id": "4887",
@@ -457,7 +457,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2811.5093
+   "score": 2802.4536
   },
   {
    "id": "70010000120383",
@@ -581,7 +581,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": 0.0,
-   "score": 4191.143
+   "score": 4165.6924
   }
  ]
 }

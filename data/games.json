@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-10T11:27:49+09:00",
-"count": 2165,
+"updated": "2026-12-14T18:30:39+09:00",
+"count": 2169,
 "items": [
 {
 "id": "70010000131656",
@@ -27,6 +27,18 @@
 "added": ""
 },
 {
+"id": "70010000114587",
+"title": "インジャスティス™ 3 / Injustice™ 3",
+"kana": "インジャスティス3インジャスティス3",
+"hw": 2,
+"date": "2027-04-27",
+"maker": "WB Games",
+"genre": "格闘",
+"img": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000114587",
+"added": "2026-12-14"
+},
+{
 "id": "70010000130409",
 "title": "FINAL FANTASY VII REVELATION",
 "kana": "ファイナルファンタジーヴィーアイアイリベレイション",
@@ -37,6 +49,18 @@
 "img": "https://img-eshop.cdn.nintendo.net/i/404e7d5692d89b6a7678b042f0b46836a833f88631d36feb77af7e61fa3fae73.jpg",
 "url": "https://store-jp.nintendo.com/item/software/D70010000130409",
 "added": ""
+},
+{
+"id": "70010000128121",
+"title": "スパイロ™ 遥かなる世界へ",
+"kana": "エスパイロウエーレルムビヨンドゥ",
+"hw": 2,
+"maker": "Activision",
+"genre": "アドベンチャー アクション",
+"img": "https://img-eshop.cdn.nintendo.net/i/533be0d4ed98a84f8c65744aba6ba1b6042c91343ac0eea63d987dd67dfff7c4.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000128121",
+"added": "",
+"date": "2027-04-02"
 },
 {
 "id": "4896",
@@ -67,6 +91,18 @@
 "date": "2027-03-18",
 "maker": "コーエーテクモゲームス",
 "added": ""
+},
+{
+"id": "70010000096715",
+"title": "The Duskbloods",
+"kana": "ザダスクブラッズ",
+"hw": 2,
+"maker": "フロム・ソフトウェア",
+"genre": "アクション",
+"img": "https://img-eshop.cdn.nintendo.net/i/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000096715",
+"added": "",
+"date": "2027-03-18"
 },
 {
 "id": "4811",
@@ -437,6 +473,18 @@
 "img": "https://img-eshop.cdn.nintendo.net/i/7cbd61aa49234dd9bdb5851e962ab3a49b7f3e83efe380d6b63647ceabc70ae2.jpg",
 "url": "https://store-jp.nintendo.com/item/software/D70010000104545",
 "added": ""
+},
+{
+"id": "70010000111649",
+"title": "バズー！ 魔法世界",
+"kana": "バズーマホウセカイ",
+"hw": 1,
+"date": "2027-01-14",
+"maker": "メビウス",
+"genre": "ロールプレイング",
+"img": "https://img-eshop.cdn.nintendo.net/i/a1c38526ebc1d798916d2b2c2f92d3672cba36eddd6dda0ebe170fc9eeb63da9.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000111649",
+"added": "2026-12-14"
 },
 {
 "id": "70010000112021-2",
@@ -25601,17 +25649,6 @@
 "added": ""
 },
 {
-"id": "70010000096715",
-"title": "The Duskbloods",
-"kana": "ザダスクブラッズ",
-"hw": 2,
-"maker": "フロム・ソフトウェア",
-"genre": "アクション",
-"img": "https://img-eshop.cdn.nintendo.net/i/1a0152b5a5f033a2055858886af3c931f22ed8f4400fc2673b7a225336f419cd.jpg",
-"url": "https://store-jp.nintendo.com/item/software/D70010000096715",
-"added": ""
-},
-{
 "id": "70010000122027",
 "title": "ポケットモンスター ウェーブ",
 "kana": "ポケットモンスターウェーブ",
@@ -25693,17 +25730,6 @@
 "added": ""
 },
 {
-"id": "70010000128121",
-"title": "Spyro™: A Realm Beyond",
-"kana": "エスパイロウエーレルムビヨンドゥ",
-"hw": 2,
-"maker": "Activision",
-"genre": "アドベンチャー",
-"img": "https://img-eshop.cdn.nintendo.net/i/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c.jpg",
-"url": "https://store-jp.nintendo.com/item/software/D70010000128121",
-"added": ""
-},
-{
 "id": "4815",
 "title": "ニンジャラ２ 未知なる惑星",
 "kana": "にんじゃら2みちなるわくせい",
@@ -25720,6 +25746,28 @@
 "hw": 2,
 "maker": "カプコン",
 "added": ""
+},
+{
+"id": "70010000120592",
+"title": "It Takes Another Two",
+"kana": "イットゥテイクエスアナザートゥー",
+"hw": 2,
+"maker": "エレクトロニック・アーツ",
+"genre": "アクション パズル アドベンチャー",
+"img": "https://img-eshop.cdn.nintendo.net/i/3fec5b5c26db41824c482cb44e2335cbe03ca0145a31ec97f6fbac0417adcd44.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000120592",
+"added": "2026-12-14"
+},
+{
+"id": "70010000111001",
+"title": "テイルズ オブ ジ アビス リプライズ",
+"kana": "テイルズオブジアビスリプライズ",
+"hw": 2,
+"maker": "バンダイナムコエンターテインメント",
+"genre": "ロールプレイング アクション",
+"img": "https://img-eshop.cdn.nintendo.net/i/f5ef9a5e5e634d49341326e2ffc01cfadb0030c4dce13891132be3d7c4b0c661.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000111001",
+"added": "2026-12-14"
 }
 ]
 }
