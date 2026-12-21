@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-14T18:30:39+09:00",
-"count": 2169,
+"updated": "2026-12-21T09:23:22+09:00",
+"count": 2177,
 "items": [
 {
 "id": "70010000131656",
@@ -37,6 +37,30 @@
 "img": "https://img-eshop.cdn.nintendo.net/i/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg",
 "url": "https://store-jp.nintendo.com/item/software/D70010000114587",
 "added": "2026-12-14"
+},
+{
+"id": "70010000116862",
+"title": "ロックマン: デュアル オーバーライド",
+"kana": "ロックマンデュアルオーバーライド",
+"hw": 1,
+"date": "2027-04-23",
+"maker": "カプコン",
+"genre": "アクション",
+"img": "https://img-eshop.cdn.nintendo.net/i/bf7c8a6a401b44c3840dfab678eb8413e2700c0d70e9a7cb66907c267dc8659c.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000116862",
+"added": "2026-12-21"
+},
+{
+"id": "70010000133890",
+"title": "ロックマン: デュアル オーバーライド",
+"kana": "ロックマンデュアルオーバーライド",
+"hw": 2,
+"date": "2027-04-23",
+"maker": "カプコン",
+"genre": "アクション",
+"img": "https://img-eshop.cdn.nintendo.net/i/bf7c8a6a401b44c3840dfab678eb8413e2700c0d70e9a7cb66907c267dc8659c.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000133890",
+"added": "2026-12-21"
 },
 {
 "id": "70010000130409",
@@ -184,6 +208,18 @@
 "date": "2027-02-25",
 "maker": "コーエーテクモゲームス",
 "added": ""
+},
+{
+"id": "70010000138184",
+"title": "絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章",
+"kana": "エホンシリーズ「ウソツキヒメノアキラ「ワルイオウサマノアキラ",
+"hw": 2,
+"date": "2027-02-25",
+"maker": "日本一ソフトウェア",
+"genre": "アドベンチャー ロールプレイング",
+"img": "https://img-eshop.cdn.nintendo.net/i/a8c0ea67e05d092cfd2cf076ed2c478807cc5f49299a607932f66f615fdda918.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000138184",
+"added": "2026-12-21"
 },
 {
 "id": "70010000120383",
@@ -418,6 +454,18 @@
 "added": ""
 },
 {
+"id": "70010000126757",
+"title": "トロピコ 7 スペシャルエディション",
+"kana": "トロピコ7スペシャルエディション",
+"hw": 2,
+"date": "2027-01-28",
+"maker": "KalypsoMediaGroup",
+"genre": "シミュレーション ストラテジー",
+"img": "https://img-eshop.cdn.nintendo.net/i/b3efce32566f06b55323fde76d43e900535d39e333ab588c486e958fb889a85b.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000126757",
+"added": "2026-12-21"
+},
+{
 "id": "4910",
 "title": "餓狼伝説 City of the Wolves Starter Edition",
 "kana": "がろうでんせつ",
@@ -425,6 +473,18 @@
 "date": "2027-01-21",
 "maker": "SNK",
 "added": ""
+},
+{
+"id": "70010000140330",
+"title": "Delve Survivors™: A Dungeon Roguelike",
+"kana": "デルブサバイバーエスエーダンジョンロウグライク",
+"hw": 2,
+"date": "2027-01-21",
+"maker": "NGJ",
+"genre": "ロールプレイング ストラテジー",
+"img": "https://img-eshop.cdn.nintendo.net/i/e63324113c9e727f7256176bd092ee4ceb044ccc312d034edd7fcaaafb8fcdd5.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000140330",
+"added": "2026-12-21"
 },
 {
 "id": "70010000122043",
@@ -590,6 +650,66 @@
 "date": "2026-12-17",
 "maker": "LEMORION",
 "added": ""
+},
+{
+"id": "70010000133044",
+"title": "鉄道にっぽん！ RealPro JR東海 特急ひだ 名古屋－富山 JR西日本 編",
+"kana": "テツドウニッポンリアルプロジェイアールトウカイトッキュウヒダナゴヤトヤマジェイアールニシニホンヘン",
+"hw": 1,
+"date": "2026-12-17",
+"maker": "ソニックパワード",
+"genre": "シミュレーション アーケード トレーニング 学習",
+"img": "https://img-eshop.cdn.nintendo.net/i/9a3b82178f4b7654d6fde24cbe95f86fbfea7d3aba9fa2e4217323452dab69e3.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000133044",
+"added": "2026-12-21"
+},
+{
+"id": "70010000092737-2",
+"title": "バニーガーデン2",
+"kana": "バニーガーデン2",
+"hw": 1,
+"date": "2026-12-17",
+"maker": "qureate",
+"genre": "アドベンチャー 実用",
+"img": "https://img-eshop.cdn.nintendo.net/i/5eef7cf8e320cde49bcc5d88c4eac1442036a02fd387eec03c0179ed42c22c8d.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000092737",
+"added": "2026-12-21"
+},
+{
+"id": "70010000095691-2",
+"title": "へべれけ ばにーがーでん",
+"kana": "ヘベレケバニーガーデン",
+"hw": 1,
+"date": "2026-12-17",
+"maker": "qureate",
+"genre": "アクション アドベンチャー 実用",
+"img": "https://img-eshop.cdn.nintendo.net/i/f676e573a4f3cb24017cc0a8e937cea60cb3bd7d53c789531c05eb080e08cbbb.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000095691",
+"added": "2026-12-21"
+},
+{
+"id": "70010000104444-2",
+"title": "Lumo 2",
+"kana": "ルーエムオー2",
+"hw": 1,
+"date": "2026-12-17",
+"maker": "SOFT SOURCE",
+"genre": "アクション アドベンチャー パズル",
+"img": "https://img-eshop.cdn.nintendo.net/i/3b8ae20a0620bc2919e576e46d6440c80e8065a1a69db4686e0e9d5257e81712.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000104444",
+"added": "2026-12-21"
+},
+{
+"id": "70010000105646-2",
+"title": "きかんしゃトーマスとなかまたち™：ソドー島の不思議",
+"kana": "キカンシャトーマストナカマタチソドートウノフシギ",
+"hw": 1,
+"date": "2026-12-17",
+"maker": "Dovetail Games",
+"genre": "アドベンチャー シミュレーション",
+"img": "https://img-eshop.cdn.nintendo.net/i/70c97187c2069f906889f38fe293662422c2d3401b6c3dce523ad781a9aa13bf.jpg",
+"url": "https://store-jp.nintendo.com/item/software/D70010000105646",
+"added": "2026-12-21"
 },
 {
 "id": "70010000064277",
@@ -24517,7 +24637,7 @@
 "date": "2018-07-26",
 "maker": "Epic Games",
 "genre": "スポーツ レース アクション",
-"img": "https://img-eshop.cdn.nintendo.net/i/93d8c90d84e815f9177a587d0693504f81d19f85ef9bf2484ac5ad54478b3876.jpg",
+"img": "https://img-eshop.cdn.nintendo.net/i/df9acb282214cc9912dd3e994c0740150a90ce2150c43ed1701f1c78865ad210.jpg",
 "url": "https://store-jp.nintendo.com/item/software/D70010000000459",
 "added": ""
 },
@@ -25632,14 +25752,6 @@
 "added": ""
 },
 {
-"id": "4889",
-"title": "ロックマン: デュアル オーバーライド",
-"kana": "ろっくまん: でゅある おーばーらいど",
-"hw": 1,
-"maker": "カプコン",
-"added": ""
-},
-{
 "id": "4445",
 "title": "ボーダーランズ4",
 "kana": "ぼーだーらんず4",
@@ -25737,14 +25849,6 @@
 "maker": "ガンホー・オンライン・エンターテイメント",
 "img": "https://assets.topics.apps-jp.nintendo.com/image/2026/05/27103114360582/1280/c436220e36e44ca28bb67a0a34c7e2ce.webp",
 "url": "https://www.nintendo.com/jp/topics/article/1b050f16-6e37-4181-8338-6187b6207366",
-"added": ""
-},
-{
-"id": "4888",
-"title": "ロックマン: デュアル オーバーライド",
-"kana": "ろっくまん: でゅある おーばーらいど",
-"hw": 2,
-"maker": "カプコン",
 "added": ""
 },
 {

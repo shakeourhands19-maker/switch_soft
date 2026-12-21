@@ -1,35 +1,35 @@
 {
- "run": "2026-12-14T18:30:39+09:00",
+ "run": "2026-12-21T09:23:22+09:00",
  "tried": [
   {
    "hard": "1_HAC",
-   "sform_filter_total": 1929,
+   "sform_filter_total": 1935,
    "package_share": 1.0
   },
   {
    "hard": "1_HAC",
    "mode": "sform",
-   "count": 1929,
-   "total": 1929
+   "count": 1935,
+   "total": 1935
   },
   {
    "hard": "05_BEE",
-   "sform_filter_total": 259,
+   "sform_filter_total": 264,
    "package_share": 1.0
   },
   {
    "hard": "05_BEE",
    "mode": "sform",
-   "count": 259,
-   "total": 259
+   "count": 264,
+   "total": 264
   }
  ],
- "raw": 2188,
- "switch_items": 2188,
- "package_detected": 2168,
- "used": 2168,
- "new": 4,
- "total": 2169,
+ "raw": 2199,
+ "switch_items": 2199,
+ "package_detected": 2176,
+ "used": 2176,
+ "new": 10,
+ "total": 2177,
  "keys": {
   "id": 500,
   "title": 500,
@@ -169,32 +169,36 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 709.1277
+   "score": 705.5439
   },
   {
-   "id": "4889",
+   "id": "70010000116862",
    "title": "ロックマン: デュアル オーバーライド",
-   "text": null,
+   "text": "ロックマンとブルース、それぞれプレイスタイルの異なるキャラクターが平和を取り戻すために立ち上がる！\n自分自身の限界を超える「オーバーライド」を駆使し、強敵との戦いに挑め。\n\nシリーズならではのステージ攻略の楽しさに加えて、カスタムチップによる新たな戦略性を融合したロックマン新体験がキミを待つ。\n\n●プレイヤーキャラクター\n今作ではロックマンに加えて、ブルースがプレイアブルキャラクターとして登場！\n遠距離・近距離の両方から攻撃できるロックマンと、\n近距離に特化した攻撃が特徴のブルースを選択することができる。\n\n●オーバーライドシステム\nロボットが自らの意志でリミッターを解除し、わずかな時間だが限界を超えた力を引き出すことができるシステム。\nただし、オーバーライドが解除されると限界を超えた反動で、しばらくの間、様々な性能が低下してしまうため、使いどころを見極める必要がある。\n\n●特殊武器\nロックマンが倒したロボットたちの特殊能力を解析して開発された武器。\n武器それぞれが個性的な攻撃性能を持っている。\nロックバスターと違い、使用するたびに武器エネルギーを消費する。\n\n●シールドアクション\nブルースが倒したロボットたちの戦闘データを解析し、ブルースシールドに特別な効果を追加実装。\nコマンド入力によって様々な特殊アクションを発現する。\n連続使用するとオーバーヒートしてしまうので要注意。\n\n●カスタムチップシステム\nロックマンたちに組み込まれた新たなシステム。\nロックマンたちの性能を変化させたり、強化する効果を持った「カスタムチップ」を組み込むことによって、ロックマンたちを自由に強化することができる。\n\n●ボスキャラクター\nロックマンとブルースを待ち構える個性的なボスキャラクターたち。\n過去作に登場したボスキャラクターも復活！\n\n本製品をプレイするにはエンドユーザー使用許諾契約への同意が必要です。（https://manual.capcom.com/eula/game/）",
    "url": null,
-   "titlek": "ろっくまん: でゅある おーばーらいど",
-   "nsuid": null,
-   "pdate": "1900-01-01 00:00:00",
-   "icode": null,
+   "titlek": "ロックマンデュアルオーバーライド",
+   "nsuid": "70010000116862",
+   "pdate": "2026-12-17 07:00:00",
+   "icode": "BUBNA",
    "hard": "1_HAC",
    "sform": "HAC_DOWNLOADABLE",
-   "pprice": null,
-   "dprice": null,
-   "sdate": "2027.春",
-   "sodate": "2027D",
-   "ssitu": "not_found",
+   "pprice": 5490.0,
+   "dprice": 5490.0,
+   "sdate": "2027.4.23",
+   "sodate": "2027B04C23",
+   "ssitu": "preorder",
    "maker": "カプコン",
-   "iurl": null,
-   "genre": null,
-   "cero": null,
+   "iurl": "bf7c8a6a401b44c3840dfab678eb8413e2700c0d70e9a7cb66907c267dc8659c",
+   "genre": [
+    "アクション"
+   ],
+   "cero": [
+    "1"
+   ],
    "cdp": null,
-   "right": null,
+   "right": "©CAPCOM",
    "vcsdate": null,
-   "amiibo": "0",
+   "amiibo": "1",
    "yomi": null,
    "sicon": null,
    "n3ds": [
@@ -203,45 +207,89 @@
    "sprice": null,
    "ssdate": null,
    "sedate": null,
-   "cnsuid": null,
-   "cont": null,
-   "pmode": null,
-   "player": null,
-   "lang": null,
-   "hcopy": null,
-   "price": null,
+   "cnsuid": [
+    "70050000084842",
+    "70050000084848",
+    "70050000084854",
+    "70050000084860"
+   ],
+   "cont": [
+    "SWITCH_PRO_CONTROLLER"
+   ],
+   "pmode": [
+    "TV_MODE",
+    "TABLETOP_MODE",
+    "HANDHELD_MODE"
+   ],
+   "player": [
+    "1"
+   ],
+   "lang": [
+    "ja",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "ko",
+    "ru",
+    "zh_CN",
+    "es_US",
+    "pt_US",
+    "zh_TW",
+    "en_US",
+    "pl"
+   ],
+   "hcopy": [
+    "2人のヒーロー、2つの戦い方でステージを駆け抜けろ！"
+   ],
+   "price": 5490.0,
    "tr": "0",
    "series": null,
    "sale_flg": "0",
-   "current_price": null,
+   "current_price": 5490.0,
    "nplayer": null,
    "lplayer": null,
-   "apps": null,
-   "nso": null,
+   "apps": [
+    "0"
+   ],
+   "nso": [
+    "0"
+   ],
    "drate": [
     "0"
    ],
-   "dsdate": null,
+   "dsdate": "2027-04-23 00:00:00",
    "memo": null,
    "sform_n": "パッケージ版／ダウンロード版",
    "trisdate": null,
    "tristat": null,
-   "sslurl": null,
+   "sslurl": [
+    "f61354e48e21578aed6ceb40c7d7a39aaddd469ecdbab877c4e021604493616c",
+    "709db2bce6e4a8cc56f892206d9fd50e8aad5ea9a170cec25b514caa06096da3",
+    "f19b73d348e7f0325b10de4c19e05e4911a0fdc9174fd180bbae15318aa048d2",
+    "bd98fdeca825f1a7765abf09ca25fc83ba9be58ea2854c4478eb2264ff8847d9",
+    "d60dbe5f2ef2f17bb88f1100e997d2b4f2a0b28b4ebb3093b5d35edfb9a99ba0",
+    "54c35a3e4150b08915f89c08cc32ebb8fc9f5b4253b3752da1d10362840edd8d"
+   ],
    "mvtype": null,
    "mvname": null,
    "mvurl": null,
    "mvsdates": null,
    "mvedates": null,
-   "siurl": null,
-   "dcolors": null,
-   "sctg": null,
+   "siurl": "46fead7a129fe65319ec1344eb367a50c174b03b1d5d76d3e1814128c2c45fc9",
+   "dcolors": [
+    "FCFBF8",
+    "EC4C0D",
+    "6E335C"
+   ],
+   "sctg": "dl_soft",
    "iarc": null,
    "tag_name": null,
    "tags": null,
    "dvcsdate": null,
    "url2": null,
-   "upgrade": null,
-   "score": 709.1277
+   "upgrade": 0.0,
+   "score": 4477.0166
   },
   {
    "id": "4896",
@@ -313,7 +361,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2813.0767
+   "score": 2810.8022
   },
   {
    "id": "4811",
@@ -385,7 +433,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2810.4133
+   "score": 2808.1387
   },
   {
    "id": "4887",
@@ -457,7 +505,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": null,
-   "score": 2802.4536
+   "score": 2797.5364
   },
   {
    "id": "70010000120383",
@@ -581,7 +629,7 @@
    "dvcsdate": null,
    "url2": null,
    "upgrade": 0.0,
-   "score": 4165.6924
+   "score": 4128.9688
   }
  ]
 }
